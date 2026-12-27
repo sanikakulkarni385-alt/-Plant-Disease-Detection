@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical"
+    tools:context=".Apple_prevention">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+
+        <RelativeLayout
+            android:id="@+id/txt1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="72dp"
+                android:layout_centerHorizontal="true"
+                android:text="PREVENTION"
+                android:textColor="@color/black"
+                android:paddingTop="14dp"
+                android:textSize="25dp"
+                android:textStyle="bold"/>
+
+        </RelativeLayout>
+
+
+        <com.denzcoskun.imageslider.ImageSlider
+            android:id="@+id/image_slider"
+            android:layout_width="wrap_content"
+            android:layout_height="194dp"
+            android:layout_below="@+id/txt1"
+            android:layout_marginTop="7dp"
+            app:iss_auto_cycle="true"
+            app:iss_delay="1000"
+            app:iss_period="1000"
+            app:iss_text_align="CENTER" />
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="362dp"
+            android:layout_height="25dp"
+            android:layout_below="@+id/image_slider"
+            android:text=" Preventions for Apple Scab disease "
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="wrap_content"
+            android:layout_height="485dp"
+            android:layout_below="@+id/txt2"
+            android:layout_marginTop="-29dp"
+            android:text="\n\n1]Cultural Practices:\n\nPlant disease-resistant apple varieties such as Liberty, Enterprise, or GoldRush.
+Prune trees regularly to improve air circulation and reduce humidity.
+Rake and destroy fallen leaves to prevent fungal spores from overwintering.\n\n2]Chemical Control:\n\n
+Spray fungicides containing captan, mancozeb, or myclobutanil in early spring before bud break.
+Apply Bordeaux mixture (1%) as a preventive spray before the rainy season.
+\n\n3]Organic Control:\n\nUse neem oil (5ml per liter of water) or sulfur-based fungicides to prevent infection.
+Spray a mixture of baking soda (1 tsp) + mild soap + water weekly during humid weather."
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="373dp"
+            android:layout_height="42dp"
+            android:layout_below="@+id/txt3"
+            android:layout_marginTop="4dp"
+            android:text=" Preventions for  Fire Blight disease "
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt5"
+            android:layout_width="388dp"
+            android:layout_height="411dp"
+            android:layout_below="@+id/txt4"
+            android:layout_marginTop="-41dp"
+            android:text="\n\n1]Cultural Practices:\n\n
+Plant fire blight-resistant apple varieties such as Freedom, Pristine, or Enterprise.
+Prune infected branches 8–12 inches below the visible symptoms and destroy them.
+Disinfect pruning tools with a bleach solution (1 part bleach to 9 parts water) after each cut.\n\n
+2] Chemical Control:\n\n
+Apply streptomycin or oxytetracycline sprays during bloom to control bacterial infection.
+Use copper-based sprays in early spring and fall as a preventive treatment.\n\n"
+
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+
+    </RelativeLayout>
+</ScrollView>

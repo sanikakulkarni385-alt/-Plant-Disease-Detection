@@ -1,0 +1,79 @@
+package com.example.mainpage2;
+
+import androidx.appcompat.app.AppCompatActivity;
+
+import android.os.Bundle;
+import android.widget.Button;
+import android.view.View;
+import android.content.Intent;
+import android.widget.ImageView;
+
+
+public class plantlibrary extends AppCompatActivity {
+    Button b1,b2,b3,b4;
+    ImageView backarrow;
+
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_plantlibrary);
+        b1 = (findViewById(R.id.but));
+        b2 = (findViewById(R.id.bu1));
+        b3 = (findViewById(R.id.bu2));
+        b4 = (findViewById(R.id.bu3));
+        backarrow = findViewById(R.id.backarrow);
+
+
+        b1.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent=new Intent(plantlibrary.this,vegitablemainpg.class);
+                startActivity(intent);
+
+            }
+        });
+        b2.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent=new Intent(plantlibrary.this,fruitsmainpage.class);
+                startActivity(intent);
+            }
+        });
+        b3.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent=new Intent(plantlibrary.this,cropsmainpage.class);
+                startActivity(intent);
+            }
+        });
+        b4.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent=new Intent(plantlibrary.this,flowermainpage.class);
+                startActivity(intent);
+            }
+        });
+        backarrow.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(plantlibrary.this,MainActivity.class);
+                startActivity(intent);
+            }
+        });
+
+
+        backarrow.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(plantlibrary.this,MainActivity.class);
+                startActivity(intent);
+            }
+        });
+
+
+
+
+
+    }
+}

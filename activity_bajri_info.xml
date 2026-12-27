@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:scrollbars="vertical"
+android:background="@drawable/information"
+tools:context=".Bajri_info">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+
+    <RelativeLayout
+        android:id="@+id/head"
+        android:layout_width="226dp"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+
+        <TextView
+            android:id="@+id/txt"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingLeft="60dp"
+            android:paddingTop="11dp"
+            android:text="Bajri"
+            android:textColor="@color/black"
+            android:textSize="24dp"
+            android:textStyle="bold" />
+
+
+    </RelativeLayout>
+
+
+
+    <ImageView
+        android:id="@+id/vi"
+        android:layout_width="108dp"
+        android:layout_height="92dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="54dp"
+        android:src="@drawable/bajra" />
+
+    <TextView
+        android:id="@+id/txt1"
+        android:layout_width="393dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/vi"
+        android:paddingLeft="18dp"
+        android:text="Disease caused in bajri plant :\n\n1] Downy Mildew :\n"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="374dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt1"
+        android:layout_marginTop="-10dp"
+        android:padding="18dp"
+        android:text="Cause :\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="393dp"
+        android:layout_height="224dp"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="-53dp"
+        android:padding="18dp"
+        android:text=" Downy Mildew in Bajri (Pearl Millet) is caused by the fungus Sclerospora graminicola. It thrives in warm, humid conditions, especially when there is prolonged leaf wetness due to rainfall or irrigation. The disease spreads through airborne spores and infected seeds, attacking young plants and causing chlorotic streaks on leaves. \n"
+        android:textSize="17dp" />
+
+    <TextView
+        android:id="@+id/txt4"
+        android:layout_width="377dp"
+        android:layout_height="65dp"
+        android:layout_below="@+id/txt3"
+        android:layout_marginTop="-31dp"
+        android:padding="18dp"
+        android:text="Symptoms:\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt4"
+        android:layout_marginTop="-35dp"
+        android:padding="18dp"
+        android:text="1]Leaf Symptoms:\n
+Yellowing and chlorotic streaks on young leaves.
+White, downy fungal growth on the underside of leaves in humid conditions.\n2]Stunted Growth:\n
+Infected plants show poor growth and reduced tillering.\n3]Malformed Earheads (Green Ear Symptom):\n
+Earheads remain green, leafy, and do not produce grains.
+Severe infections cause complete sterility, leading to yield loss."
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img"
+        android:layout_width="394dp"
+        android:layout_height="198dp"
+        android:layout_below="@+id/txt5"
+        android:layout_marginTop="9dp"
+        android:src="@drawable/downymildew" />
+
+    <TextView
+        android:id="@+id/txt6"
+        android:layout_width="387dp"
+        android:layout_height="64dp"
+        android:layout_below="@+id/img"
+        android:layout_marginTop="7dp"
+        android:padding="18dp"
+        android:text="2] Ergot Disease \n"
+        android:textColor="@color/black"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt7"
+        android:layout_width="364dp"
+        android:layout_height="54dp"
+        android:layout_below="@+id/txt6"
+        android:layout_marginTop="-27dp"
+        android:padding="18dp"
+        android:text=" Cause : \n"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt8"
+        android:layout_width="wrap_content"
+        android:layout_height="217dp"
+        android:layout_below="@+id/txt7"
+        android:layout_marginTop="-25dp"
+        android:padding="18dp"
+        android:text="Ergot disease in bajri (pearl millet) is caused by the fungal pathogen Claviceps fusiformis. The disease primarily spreads through fungal spores that infect the flowers during the flowering stage, particularly under humid and rainy conditions. Infected grains produce a sticky, honeydew-like substance, which attracts insects that further spread the disease. \n"
+        android:textColor="@color/black"
+        android:textSize="17dp" />
+
+    <TextView
+        android:id="@+id/txt9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt8"
+        android:layout_marginTop="-28dp"
+        android:padding="18dp"
+        android:text="Symptoms:\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt9"
+        android:layout_marginTop="-33dp"
+        android:text="1] Honeydew Secretion (Early Stage):\n
+A sticky, yellowish or brownish fluid oozes from infected grains.
+Attracts insects, which help spread the disease.\n
+2] Sclerotia Formation (Later Stage):\n
+Infected grains are replaced by hard, dark brown to black fungal structures called sclerotia.
+These sclerotia are toxic if consumed by humans or animals.\n
+3] Malformed Grains and Reduced Yield:\n
+Affected grains are shriveled, elongated, or misshapen.
+Can lead to poor grain quality and yield loss.\n"
+        android:textColor="@color/black"
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img1"
+        android:layout_width="393dp"
+        android:layout_height="213dp"
+        android:layout_below="@+id/txt10"
+        android:layout_marginTop="15dp"
+        android:src="@drawable/ergotdisease" />
+
+    <Button
+        android:id="@+id/b1"
+        android:layout_width="393dp"
+        android:layout_height="61dp"
+        android:layout_below="@+id/img1"
+        android:layout_marginTop="10dp"
+        android:text="view preventions"
+        android:textSize="17dp" />
+
+
+</RelativeLayout>
+</ScrollView>

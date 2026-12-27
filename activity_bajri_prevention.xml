@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:scrollbars="vertical"
+android:background="@drawable/prevention"
+tools:context=".Bajri_prevention"
+    >
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+
+    <RelativeLayout
+        android:id="@+id/txt1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="72dp"
+            android:layout_centerHorizontal="true"
+            android:text="PREVENTION"
+            android:textColor="@color/black"
+            android:paddingTop="14dp"
+            android:textSize="20dp"
+            android:textStyle="bold"/>
+
+    </RelativeLayout>
+
+
+    <com.denzcoskun.imageslider.ImageSlider
+        android:id="@+id/image_slider"
+        android:layout_width="394dp"
+        android:layout_height="178dp"
+        android:layout_below="@+id/txt1"
+        android:layout_marginTop="9dp"
+        app:iss_auto_cycle="true"
+        app:iss_delay="1000"
+        app:iss_period="1000"
+        app:iss_text_align="CENTER" />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="376dp"
+        android:layout_height="40dp"
+        android:layout_below="@+id/image_slider"
+        android:layout_marginTop="12dp"
+        android:text=" Preventions for Downy Mildew disease "
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="393dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="12dp"
+        android:text="\n\n1] Use Resistant Varieties :\n\nPlant resistant bajri varieties like ICTP-8203, WCC-75, ICMV-155, and HHB-67 to reduce susceptibility.\n\n
+
+2] Seed Treatment :\n\n
+Treat seeds with Metalaxyl (Ridomil 35% WP) @ 2 g/kg of seed before sowing.
+Alternatively, use Trichoderma viride (biocontrol agent) @ 4 g/kg of seed for organic protection.\n\n
+
+3] Crop Rotation and Field Sanitation :\n\n
+Avoid continuous bajri cultivation—rotate with legumes, pulses, or oilseeds to break the disease cycle.
+Remove and burn infected plants to stop the spread of spores."
+
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/txt4"
+        android:layout_width="393dp"
+        android:layout_height="54dp"
+        android:layout_below="@+id/txt3"
+        android:layout_marginTop="4dp"
+        android:text=" Preventions for  Ergot Disease  disease "
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt5"
+        android:layout_width="wrap_content"
+        android:layout_height="346dp"
+        android:layout_below="@+id/txt4"
+        android:layout_marginTop="-21dp"
+        android:text="\n\n1]Use Disease-Free and Resistant Seeds:\n\n
+Select certified, disease-free seeds and use resistant varieties to reduce susceptibility.\n\n
+2] Crop Rotation and Field Hygiene:\n\n
+Rotate with non-host crops (like pulses) to break the disease cycle.
+Remove and destroy infected panicles before they release spores.\n\n
+3]Seed Treatment:\n\n
+Treat seeds with Captan or Carbendazim (2 g/kg of seed) before sowing to prevent early infection."
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+
+</RelativeLayout>
+</ScrollView>

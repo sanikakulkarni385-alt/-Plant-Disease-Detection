@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/prevention"
+    tools:context=".cabbageprevention">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="vertical">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="18dp">
+
+            <RelativeLayout
+                android:id="@+id/txt1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/backarrow"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/baseline_arrow_back_24" />
+                <TextView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="72dp"
+                    android:layout_centerHorizontal="true"
+                    android:text="PREVENTION"
+                    android:textColor="@color/black"
+                    android:paddingTop="14dp"
+                    android:textSize="20dp"
+                    android:textStyle="bold"/>
+
+            </RelativeLayout>
+
+
+
+            <com.denzcoskun.imageslider.ImageSlider
+                android:id="@+id/image_slider"
+                android:layout_below="@+id/txt1"
+                android:layout_width="414dp"
+                android:layout_height="201dp"
+                app:iss_auto_cycle="true"
+                app:iss_delay="1000"
+                app:iss_period="1000"
+                app:iss_text_align="CENTER" />
+
+            <TextView
+                android:id="@+id/txt2"
+                android:layout_width="362dp"
+                android:layout_height="25dp"
+                android:layout_below="@+id/image_slider"
+                android:text=" Preventions for blackroot disease "
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="16dp" />
+
+            <TextView
+                android:id="@+id/txt3"
+                android:layout_width="wrap_content"
+                android:layout_height="417dp"
+                android:layout_below="@+id/txt2"
+                android:layout_marginTop="-29dp"
+                android:text="\n\n1] Crop Rotation : \n\nRotate crops with non-brassica plants (like legumes, grains, or onions) for at least 3–4 years. Avoid planting cabbage or other cruciferous vegetables in infected soil.\n\n2] Soil Management:\n\n
+    Maintain a soil pH of 6.5–7.2 by adding lime, as the fungus thrives in acidic soil.
+    Improve soil drainage to prevent waterlogging, which encourages fungal growth.
+    Add organic matter to enhance soil health and microbial activity.\n\n 3] Sanitation Practices
+    Remove and destroy infected plants to prevent the spread of the disease.
+    Clean tools, equipment, and boots after working in infected fields to prevent contamination.
+    Avoid moving soil from infected areas to healthy fields."
+                android:textColor="@color/black"
+                android:textSize="16dp" />
+
+            <TextView
+                android:id="@+id/txt4"
+                android:layout_width="364dp"
+                android:layout_height="59dp"
+                android:layout_below="@+id/txt3"
+                android:textStyle="bold"
+                android:text=" Preventions for clubroot disease "
+                android:textColor="@color/black"
+                android:textSize="16dp" />
+
+            <TextView
+                android:id="@+id/txt5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/txt4"
+                android:layout_marginTop="-58dp"
+                android:text="\n\n1] Sanitation and Hygiene
+Remove infected plants and roots carefully to prevent pathogen spread.
+Disinfect garden tools and equipment after working in infected soil.
+Prevent soil movement from contaminated areas via shoes, tools, and machinery.\n\n2] Use Soil Amendments
+Apply calcium, boron, or gypsum to improve soil conditions.
+Organic matter (e.g., compost) can help suppress the pathogen.\n\n3] Improve Soil Drainage
+Clubroot thrives in wet and compacted soils, so ensure good drainage.
+Avoid overwatering and use raised beds or ridges if needed."
+                android:textColor="@color/black"
+                android:textSize="16dp" />
+
+
+        </RelativeLayout>
+    </ScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

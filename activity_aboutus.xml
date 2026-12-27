@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+tools:context=".aboutus">
+
+<RelativeLayout
+
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/bg4">
+
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+        <TextView
+            android:id="@+id/t1"
+
+            android:layout_width="wrap_content"
+            android:layout_height="72dp"
+            android:layout_centerHorizontal="true"
+            android:text="ABOUT US"
+            android:textColor="@color/black"
+            android:textSize="30dp"
+            android:paddingTop="10dp"
+            android:textStyle="bold"/>
+
+
+    <TextView
+        android:id="@+id/text1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/t1"
+        android:layout_marginTop="4dp"
+        android:text="Welcome to Green Saviour, an Android-based solution designed to identify plant diseases quickly and accurately. Our technology leverages machine learning and image processing to help farmers and gardeners detect plant issues early, reducing crop loss and improving agricultural productivity. Our goal is to make plant care smarter, easier, and more efficient."
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/t2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/text1"
+        android:layout_marginTop="-2dp"
+        android:text="How it Works"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText,SpUsage" />
+
+    <TextView
+        android:id="@+id/text2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/t2"
+        android:layout_marginTop="0dp"
+        android:text="Our app uses machine learning and image processing to analyze plant health:\n1. Capture an Image – Take a photo of the affected plant\n2. AI Diagnosis – Our system identifies the disease in seconds.\n3. Solutions and Remedies – Get expert recommendations for treatment.\n4. Prevention Tips – Learn how to keep your plants healthy.\n"
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/t3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/text2"
+        android:layout_marginTop="7dp"
+        android:text="Why Choose Us?"
+        android:textSize="20dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/text3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/t3"
+        android:layout_marginTop="6dp"
+        android:text="1.Fast and Accurate – AI-powered disease detection.\n2.Easy to Use – Simple interface for all users.\n3.Expert Solutions – Reliable treatment recommendations.\n4.Sustainable Farming – Supports eco-friendly agriculture."
+        android:textSize="16dp"
+        tools:ignore="HardcodedText,SpUsage" />
+</RelativeLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
