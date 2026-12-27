@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+    android:background="@drawable/prevention"
+android:scrollbars="vertical">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+    <RelativeLayout
+        android:id="@+id/txt1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="72dp"
+            android:layout_centerHorizontal="true"
+            android:text="PREVENTION"
+            android:textColor="@color/black"
+            android:paddingTop="14dp"
+            android:textSize="20dp"
+            android:textStyle="bold"/>
+
+    </RelativeLayout>
+
+
+
+
+
+    <com.denzcoskun.imageslider.ImageSlider
+        android:id="@+id/image_slider"
+        android:layout_below="@+id/txt1"
+        android:layout_width="414dp"
+        android:layout_height="201dp"
+        app:iss_auto_cycle="true"
+        app:iss_delay="1000"
+        app:iss_period="1000"
+        app:iss_text_align="CENTER" />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="362dp"
+        android:layout_height="25dp"
+        android:layout_below="@+id/image_slider"
+        android:text=" Preventions for powdery mildew  disease "
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="wrap_content"
+        android:layout_height="400dp"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="-29dp"
+        android:text="\n\n1] Proper Spacing :\n\nEnsure adequate spacing between plants to improve air circulation.\n\n2]Avoid Overhead Watering : \n\nWater at the base of the plant to keep leaves dry.\n\n3]Remove Infected Leaves : \n\nPrune and destroy affected leaves to prevent the spread.\n\n4]Crop Rotation : \n\nAvoid planting okra in the same spot every season."
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/txt4"
+        android:layout_width="364dp"
+        android:layout_height="59dp"
+        android:layout_below="@+id/txt3"
+        android:textStyle="bold"
+        android:text=" Preventions for yellow Vein Mosaic Virus disease "
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/txt5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt4"
+        android:layout_marginTop="-58dp"
+        android:text="\n\n1]Control Whiteflies (Vector Management):\n\n
+Use Yellow Sticky Traps: \nPlace yellow sticky traps around the field to attract and trap whiteflies.\n
+Apply Neem-Based Products:\n Use neem oil (5 ml/L) or neem cake in soil to repel whiteflies.\n
+Biological Control: \nIntroduce natural predators like ladybugs and lacewings that feed on whiteflies.\n
+Chemical Control (if necessary): \nUse insecticides like imidacloprid (0.3 ml/L) or thiamethoxam (0.2 g/L) when whitefly populations are high.\n\n
+2] Cultural Practices:\n\n
+Crop Rotation: Avoid continuous cultivation of okra in the same field. Rotate with non-host crops like cereals and legumes.\n
+Sanitation: Remove and destroy infected plants immediately to prevent further spread.\n
+Early Sowing: Sow the crop early in the season to escape peak whitefly populations.\n
+Maintain Proper Spacing: Avoid overcrowding to improve air circulation and reduce humidity, which favors whiteflies.\n\n3]Avoid Growing Near Alternate Hosts:\n\n
+Remove weeds like Parthenium, Abutilon, and Croton, which act as alternate hosts for the virus and whiteflies."
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+
+</RelativeLayout>
+</ScrollView>

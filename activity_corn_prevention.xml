@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:scrollbars="vertical"
+android:background="@drawable/prevention"
+tools:context=".Corn_prevention">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+
+    <RelativeLayout
+        android:id="@+id/txt1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="72dp"
+            android:layout_centerHorizontal="true"
+            android:text="PREVENTION"
+            android:textColor="@color/black"
+            android:paddingTop="14dp"
+            android:textSize="20dp"
+            android:textStyle="bold"/>
+
+    </RelativeLayout>
+
+
+    <com.denzcoskun.imageslider.ImageSlider
+        android:id="@+id/image_slider"
+        android:layout_width="394dp"
+        android:layout_height="180dp"
+        android:layout_below="@+id/txt1"
+        android:layout_marginTop="10dp"
+        app:iss_auto_cycle="true"
+        app:iss_delay="1000"
+        app:iss_period="1000"
+        app:iss_text_align="CENTER" />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="393dp"
+        android:layout_height="38dp"
+        android:layout_below="@+id/image_slider"
+        android:layout_marginTop="10dp"
+        android:text=" Preventions for  Corn Smut disease "
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="wrap_content"
+        android:layout_height="463dp"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="-13dp"
+        android:text="\n\n1] Use Resistant Varieties:\n\n
+Plant resistant corn hybrids or varieties that are less susceptible to smut. Many commercial varieties are bred with resistance to smut.
+If available, use local resistant varieties suited to your region's conditions.\n\n
+2] Practice Crop Rotation:\n\n
+Avoid monocropping (growing corn in the same field year after year).
+Rotate corn with non-host crops (such as legumes or soybeans) to break the disease cycle.
+Four-year crop rotation is typically recommended to reduce smut buildup in the soil.\n\n
+3] Control Weeds and Volunteer Corn Plants:\n\n
+Weeds can serve as a host for the smut pathogen. Control weeds around the cornfield.
+Remove volunteer corn plants (corn growing from leftover seed) in fields during the off-season, as they can harbor the pathogen."
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/txt4"
+        android:layout_width="364dp"
+        android:layout_height="59dp"
+        android:layout_below="@+id/txt3"
+        android:textStyle="bold"
+        android:text=" Preventions for  Corn ear rot  disease "
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/txt5"
+        android:layout_width="wrap_content"
+        android:layout_height="478dp"
+        android:layout_below="@+id/txt4"
+        android:layout_marginTop="-58dp"
+        android:text="\n\n1] Use Resistant Varieties:\n\n
+Choose hybrid corn varieties that are resistant to ear rot diseases, especially if the field has a history of ear rot infections.
+Many hybrids are designed to resist Fusarium and other common ear rot pathogens.\n\n
+2] Crop Rotation:\n\n
+Rotate corn with non-cereal crops like soybeans or legumes to break the disease cycle.
+Avoid planting corn on the same field consecutively, as the pathogens can survive in the soil or on crop residue.
+3] Proper Field Management:\n\n
+Reduce stress on plants by ensuring they receive adequate water and nutrients. Stress weakens plants and makes them more susceptible to infections.
+Maintain proper plant spacing to ensure adequate air circulation, which helps reduce moisture accumulation on the ears."
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+
+</RelativeLayout>
+</ScrollView>

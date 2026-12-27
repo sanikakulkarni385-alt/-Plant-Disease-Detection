@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical"
+    android:background="@drawable/information">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+        <TextView
+            android:id="@+id/txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="carrot"
+            android:textSize="24dp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:padding="18dp" />
+
+        <ImageView
+            android:id="@+id/vi"
+            android:layout_width="108dp"
+            android:layout_height="92dp"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="54dp"
+            android:src="@drawable/carrot"/>
+
+        <TextView
+            android:id="@+id/txt1"
+            android:layout_width="366dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/vi"
+            android:paddingLeft="18dp"
+            android:text="Disease caused in carrot plant :\n\n1]  Alternaria Leaf Blight\n"
+            android:textSize="17dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="374dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt1"
+            android:layout_marginTop="-10dp"
+            android:padding="18dp"
+            android:text="Cause :\n"
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="wrap_content"
+            android:layout_height="176dp"
+            android:layout_below="@+id/txt2"
+            android:layout_marginTop="-53dp"
+            android:padding="18dp"
+            android:text="Cause: Alternaria dauci (fungus)
+
+Symptoms: Brown leaf spots, yellowing, defoliation.
+"
+
+            android:textSize="17dp" />
+
+
+
+
+        <ImageView
+            android:id="@+id/img"
+            android:layout_width="393dp"
+            android:layout_height="207dp"
+            android:layout_below="@+id/txt3"
+            android:src="@drawable/carrot"
+            />
+
+        <TextView
+            android:id="@+id/txt6"
+            android:layout_width="360dp"
+            android:layout_height="66dp"
+            android:layout_below="@+id/img"
+            android:layout_marginTop="7dp"
+            android:padding="18dp"
+            android:text="2] Root Knot Nematode \n"
+            android:textColor="@color/black"
+            android:textSize="17dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt7"
+            android:layout_width="364dp"
+            android:layout_height="54dp"
+            android:layout_below="@+id/txt6"
+            android:layout_marginTop="-27dp"
+            android:padding="18dp"
+            android:text=" Cause : \n"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt8"
+            android:layout_width="wrap_content"
+            android:layout_height="117dp"
+            android:layout_below="@+id/txt7"
+            android:layout_marginTop="-25dp"
+            android:padding="18dp"
+            android:text="Cause: Meloidogyne spp. (nematodes)
+
+Symptoms: Galls on roots, stunted growth."
+            android:textColor="@color/black"
+            android:textSize="17dp" />
+
+
+
+
+
+        <ImageView
+            android:id="@+id/img1"
+            android:layout_width="393dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt8"
+            android:layout_marginTop="-12dp"
+            android:src="@drawable/tamtatot" />
+
+        <Button
+            android:id="@+id/b1"
+            android:layout_width="356dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/img1"
+            android:layout_marginTop="10dp"
+            android:text="view preventions"
+            android:textSize="17dp" />
+
+
+    </RelativeLayout>
+</ScrollView>

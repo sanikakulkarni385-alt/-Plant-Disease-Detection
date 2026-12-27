@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="@drawable/bgg1"
+
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:id="@+id/head"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingRight="10dp"
+        android:paddingTop="10dp"
+        android:text="Green Savior"
+        android:textSize="25dp"
+        android:layout_alignParentRight="true"
+        android:textStyle="bold" />
+
+    <com.denzcoskun.imageslider.ImageSlider
+        android:id="@+id/image_slider"
+        android:layout_width="wrap_content"
+        android:layout_height="192dp"
+        android:layout_below="@+id/head"
+        android:layout_marginTop="21dp"
+        app:iss_auto_cycle="true"
+        app:iss_delay="1000"
+        app:iss_period="1000"
+        app:iss_text_align="CENTER"
+        tools:ignore="MissingConstraints" />
+
+
+
+
+
+
+    <Button
+        android:id="@+id/scanplant"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/image_slider"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:layout_marginEnd="148dp"
+        android:text="Scan Plant"
+        android:textSize="15dp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/material_dynamic_primary20" />
+
+    <com.denzcoskun.imageslider.ImageSlider
+        android:id="@+id/image_slider1"
+        android:layout_width="wrap_content"
+        android:layout_height="192dp"
+        android:layout_below="@+id/scanplant"
+        android:layout_marginTop="21dp"
+        app:iss_auto_cycle="true"
+        app:iss_delay="1000"
+        app:iss_period="1000"
+        app:iss_text_align="CENTER"
+        tools:ignore="MissingConstraints" />
+
+
+
+
+    <ImageView
+        android:id="@+id/home"
+        android:layout_width="40dp"
+        android:layout_height="100dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="-10dp"
+        android:src="@drawable/baseline_home_24" />
+
+    <ImageView
+        android:id="@+id/pantli"
+        android:layout_width="40dp"
+        android:layout_height="100dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="266dp"
+        android:layout_marginBottom="-12dp"
+        android:src="@drawable/baseline_filter_vintage_24" />
+
+    <ImageView
+        android:id="@+id/contact"
+        android:layout_width="40dp"
+        android:layout_height="100dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="202dp"
+        android:layout_marginBottom="-11dp"
+        android:src="@drawable/baseline_call_24" />
+
+    <ImageView
+        android:id="@+id/help"
+        android:layout_width="40dp"
+        android:layout_height="100dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="142dp"
+        android:layout_marginBottom="-13dp"
+        android:src="@drawable/baseline_help_24" />
+
+    <ImageView
+        android:id="@+id/about"
+        android:layout_width="40dp"
+        android:layout_height="100dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="78dp"
+        android:layout_marginBottom="-12dp"
+        android:src="@drawable/baseline_groups_24" />
+
+    <ImageView
+        android:id="@+id/accout"
+        android:layout_width="40dp"
+        android:layout_height="100dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="8dp"
+        android:layout_marginBottom="-9dp"
+        android:src="@drawable/baseline_account_circle_24" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/floating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="6dp"
+        android:layout_marginBottom="92dp"
+        android:src="@drawable/baseline_chat_24" />
+
+
+</RelativeLayout>

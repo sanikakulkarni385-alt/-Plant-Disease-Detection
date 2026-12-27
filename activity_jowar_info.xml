@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical"
+    android:background="@drawable/information"
+    >
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+        <RelativeLayout
+            android:id="@+id/head"
+            android:layout_width="226dp"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+
+            <TextView
+                android:id="@+id/txt"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:paddingLeft="60dp"
+                android:paddingTop="11dp"
+                android:text="Jowar"
+                android:textColor="@color/black"
+                android:textSize="24dp"
+                android:textStyle="bold" />
+
+
+        </RelativeLayout>
+
+        <ImageView
+            android:id="@+id/vi"
+            android:layout_width="108dp"
+            android:layout_height="92dp"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="54dp"
+            android:src="@drawable/jowar" />
+
+        <TextView
+            android:id="@+id/txt1"
+            android:layout_width="366dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/vi"
+            android:paddingLeft="18dp"
+            android:text="Disease caused in bajri plant :\n\n1]  Grain Mold  :\n"
+            android:textSize="17dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="374dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt1"
+            android:layout_marginTop="-10dp"
+            android:padding="18dp"
+            android:text="Cause :\n"
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="wrap_content"
+            android:layout_height="181dp"
+            android:layout_below="@+id/txt2"
+            android:layout_marginTop="-53dp"
+            android:padding="18dp"
+            android:text=" Grain mold in jowar (sorghum) is primarily caused by several fungal pathogens, including species from Fusarium, Aspergillus, and Penicillium genera. These fungi infect the developing grains, resulting in mold growth that can degrade the quality of the grain. \n"
+            android:textSize="17dp" />
+
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="377dp"
+            android:layout_height="65dp"
+            android:layout_below="@+id/txt3"
+            android:layout_marginTop="-31dp"
+            android:padding="18dp"
+            android:text="Symptoms:\n"
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt4"
+            android:layout_marginTop="-35dp"
+            android:padding="18dp"
+            android:text="1]  Mold Growth on Grains:\n
+Powdery, grayish, or greenish mold on the surface of the grains.
+The grains may appear discolored or have a fuzzy appearance due to the fungal growth.\n2] Infected Grains:\nDiscoloration of kernels, which may turn pink, white, or green depending on the fungal species.
+Shriveled or underdeveloped grains may be present, affecting the overall harvest quality.\n3] Early Harvest Issues:\nPremature death of the plant can occur due to severe infection.
+Infected ears may show a dry, shriveled appearance and might not mature properly."
+            android:textSize="17dp" />
+
+        <ImageView
+            android:id="@+id/img"
+            android:layout_width="379dp"
+            android:layout_height="189dp"
+            android:layout_below="@+id/txt5"
+            android:layout_marginTop="11dp"
+            android:src="@drawable/grainmold" />
+
+        <TextView
+            android:id="@+id/txt6"
+            android:layout_width="360dp"
+            android:layout_height="66dp"
+            android:layout_below="@+id/img"
+            android:layout_marginTop="7dp"
+            android:padding="18dp"
+            android:text="2] Sorghum Rust \n"
+            android:textColor="@color/black"
+            android:textSize="17dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt7"
+            android:layout_width="364dp"
+            android:layout_height="54dp"
+            android:layout_below="@+id/txt6"
+            android:layout_marginTop="-27dp"
+            android:padding="18dp"
+            android:text=" Cause : \n"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt7"
+            android:layout_marginTop="-25dp"
+            android:padding="18dp"
+            android:text="Sorghum Rust (Puccinia purpurea) in Jowar (Sorghum) is a fungal disease that affects sorghum plants, leading to significant yield loss and reduced grain quality. The rust pathogen Puccinia purpurea causes the disease, and it spreads through windborne spores, infecting various parts of the plant, especially leaves.\n"
+            android:textColor="@color/black"
+            android:textSize="17dp" />
+
+        <TextView
+            android:id="@+id/txt9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt8"
+            android:layout_marginTop="-28dp"
+            android:padding="18dp"
+            android:text="Symptoms:\n"
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt9"
+            android:layout_marginTop="-10dp"
+            android:text="1]Reddish-Brown Pustules:\n
+The most prominent symptom is the appearance of reddish-brown pustules (rust pustules) on the upper side of the leaves.
+These pustules are filled with fungal spores, which break open to spread the disease.\n
+2] Yellowing of Leaves:\n
+The area surrounding the pustules may turn yellow, indicating that the plant is responding to the fungal infection.
+Chlorosis (yellowing) may spread, leading to premature leaf senescence (early leaf death).\n
+3] Premature Leaf Senescence:\n
+As the disease progresses, infected leaves may die off prematurely, reducing the plant’s ability to photosynthesize.
+This results in stunted plant growth and lower grain yields.
+\n"
+            android:textColor="@color/black"
+            android:textSize="17dp" />
+
+        <ImageView
+            android:id="@+id/img1"
+            android:layout_width="394dp"
+            android:layout_height="213dp"
+            android:layout_below="@+id/txt10"
+            android:layout_marginTop="11dp"
+            android:src="@drawable/sorghumrust" />
+
+        <Button
+            android:layout_width="393dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/img1"
+            android:layout_marginTop="10dp"
+            android:text="view preventions"
+            android:textSize="17dp" />
+
+
+    </RelativeLayout>
+</ScrollView>

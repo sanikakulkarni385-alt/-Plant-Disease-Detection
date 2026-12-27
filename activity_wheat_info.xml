@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical"
+    android:background="@drawable/information"
+    >
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+
+        <RelativeLayout
+            android:id="@+id/head"
+            android:layout_width="226dp"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+
+            <TextView
+                android:id="@+id/txt"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:paddingLeft="60dp"
+                android:paddingTop="11dp"
+                android:text="Wheat"
+                android:textColor="@color/black"
+                android:textSize="24dp"
+                android:textStyle="bold" />
+
+
+        </RelativeLayout>
+
+
+        <ImageView
+            android:id="@+id/vi"
+            android:layout_width="108dp"
+            android:layout_height="92dp"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="54dp"
+            android:src="@drawable/wheat" />
+
+        <TextView
+            android:id="@+id/txt1"
+            android:layout_width="372dp"
+            android:layout_height="70dp"
+            android:layout_below="@+id/vi"
+            android:layout_marginTop="14dp"
+            android:paddingLeft="18dp"
+            android:text="Disease caused in Wheat plant :\n\n1] Fusarium Head Blight  :\n"
+            android:textSize="17dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="374dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt1"
+            android:layout_marginTop="-10dp"
+            android:padding="18dp"
+            android:text="Cause :\n"
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="wrap_content"
+            android:layout_height="320dp"
+            android:layout_below="@+id/txt2"
+            android:layout_marginTop="-53dp"
+            android:padding="18dp"
+            android:text=" Fusarium Head Blight (FHB), also known as scab, is a devastating fungal disease that primarily affects the wheat crop. It is caused by the fungus Fusarium graminearum, which infects the wheat heads (spikelets), leading to poor grain quality and yield loss. The infection starts when the fungal spores land on the wheat flowers during the flowering stage and enter the plant tissue. The fungus grows and colonizes the head, causing the kernels to rot. This results in discolored, shriveled, and partially or completely destroyed grains.\n"
+            android:textSize="17dp" />
+
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="377dp"
+            android:layout_height="65dp"
+            android:layout_below="@+id/txt3"
+            android:layout_marginTop="-31dp"
+            android:padding="18dp"
+            android:text="Symptoms:\n"
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt4"
+            android:layout_marginTop="-35dp"
+            android:padding="18dp"
+            android:text="1]  Shriveled and Sterile Kernels:\n
+Kernel abortion: Infected plants may have shriveled, smaller, or empty kernels due to poor kernel development or abortion.
+Loss of grain fill: The disease affects the development of grains, leading to poor grain formation and reduced yield.\n2] Premature Ripening:\n
+Early ripening: Fusarium Head Blight can cause the infected wheat heads to mature prematurely, leading to uneven ripening. Some kernels may ripen too quickly while others remain immature.\n3] Reduced Grain Quality:\n
+Contaminated grains: Grains from Fusarium-infected heads may be infected with mycotoxins such as deoxynivalenol (DON), which reduces the quality and safety of the grain for both human consumption and livestock feed.
+Fusarium mycotoxins may also cause vomitoxin poisoning in animals, particularly in livestock that consume infected grains."
+            android:textSize="17dp" />
+
+        <ImageView
+            android:id="@+id/img"
+            android:layout_width="379dp"
+            android:layout_height="172dp"
+            android:layout_below="@+id/txt5"
+            android:layout_marginTop="11dp"
+            android:src="@drawable/fbh" />
+
+        <TextView
+            android:id="@+id/txt6"
+            android:layout_width="360dp"
+            android:layout_height="66dp"
+            android:layout_below="@+id/img"
+            android:layout_marginTop="7dp"
+            android:padding="18dp"
+            android:text="2] Tilletia \n"
+            android:textColor="@color/black"
+            android:textSize="17dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt7"
+            android:layout_width="364dp"
+            android:layout_height="54dp"
+            android:layout_below="@+id/txt6"
+            android:layout_marginTop="-27dp"
+            android:padding="18dp"
+            android:text=" Cause : \n"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt7"
+            android:layout_marginTop="-25dp"
+            android:padding="18dp"
+            android:text="Tilletia (Loose Smut) in wheat is a fungal disease caused by the fungus Tilletia species, particularly Tilletia tritici and Tilletia laevis. It infects the wheat plant's flower heads, causing a major reduction in grain yield and quality.
+
+The primary impact of this disease is on the seed heads. When the wheat plant is infected, the grains are replaced by a powdery mass of black spores, which leads to the formation of smut balls. These smut balls are filled with fungal spores instead of healthy kernels. As a result, the infected plant produces little to no grain.\n"
+            android:textColor="@color/black"
+            android:textSize="17dp" />
+
+        <TextView
+            android:id="@+id/txt9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt8"
+            android:layout_marginTop="-28dp"
+            android:padding="18dp"
+            android:text="Symptoms:\n"
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt9"
+            android:layout_marginTop="-33dp"
+            android:text="1]Black Spore Mass in Seed Heads:\n
+Infected wheat spikelets are replaced by a mass of black, powdery fungal spores instead of healthy kernels.The spores are loosely held and easily dispersed by wind \n2️] Early Infection Not Visible:\n
+
+The infection remains latent (hidden) inside the seed and is only visible when the wheat plant starts heading.
+Infected seeds appear normal before germination.\n3️] Distorted or Weak Spikes:\n
+Infected spikes may appear smaller, weak,
+\n"
+            android:textColor="@color/black"
+            android:textSize="17dp" />
+
+        <ImageView
+            android:id="@+id/img1"
+            android:layout_width="376dp"
+            android:layout_height="172dp"
+            android:layout_below="@+id/txt10"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/tillate" />
+
+        <Button
+            android:layout_width="356dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/img1"
+            android:layout_marginTop="10dp"
+            android:text="view preventions"
+            android:textSize="17dp" />
+
+
+    </RelativeLayout>
+</ScrollView>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+    android:background="@drawable/prevention"
+android:scrollbars="vertical"
+    tools:context=".marigold_prevention">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+
+
+
+    <TextView
+        android:id="@+id/txt1"
+
+        android:layout_width="wrap_content"
+        android:layout_height="72dp"
+        android:layout_centerHorizontal="true"
+        android:text="PREVENTION"
+        android:textColor="@color/black"
+        android:paddingTop="14dp"
+        android:textSize="20dp"
+        android:textStyle="bold"/>
+
+
+
+
+    <com.denzcoskun.imageslider.ImageSlider
+        android:id="@+id/image_slider"
+        android:layout_below="@+id/txt1"
+        android:layout_width="414dp"
+        android:layout_height="201dp"
+        app:iss_auto_cycle="true"
+        app:iss_delay="1000"
+        app:iss_period="1000"
+        app:iss_text_align="CENTER" />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="362dp"
+        android:layout_height="25dp"
+        android:layout_below="@+id/image_slider"
+        android:text=" Preventions for powdery mildew  disease "
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="wrap_content"
+        android:layout_height="430dp"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="-29dp"
+        android:text="\n\n1]Ensure Proper Air Circulation:\n\n
+Space plants at least 12-18 inches apart to allow good airflow.
+Prune dense foliage to reduce humidity around the plants.\n\n
+2]Avoid Overhead Watering:\n\n
+Water plants at the base rather than from above to keep leaves dry.
+Water early in the morning to allow moisture to evaporate.\n\n
+3]Apply Preventive Fungicides:\n\n
+Use organic sprays like neem oil, sulfur dust, or potassium bicarbonate.
+Chemical options include wettable sulfur or chlorothalonil-based fungicides.\n\n
+4]Grow Resistant Varieties:\n\n
+Choose disease-resistant marigold varieties to minimize risk. "
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/txt4"
+        android:layout_width="364dp"
+        android:layout_height="59dp"
+        android:layout_below="@+id/txt3"
+        android:textStyle="bold"
+        android:text=" Preventions for leaf spot  disease "
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/txt5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt4"
+        android:layout_marginTop="-58dp"
+        android:text="\n\n1]Maintain Proper Spacing and Air Circulation:\n\n
+Plant marigolds with enough space to allow good air circulation.
+Avoid overcrowding, which creates a humid environment ideal for fungal growth.
+2]Water Wisely:\n\n
+Avoid overhead watering; instead, water at the base of the plant to keep leaves dry.
+Water early in the morning to allow excess moisture to evaporate.\n\n
+3]Remove Infected Leaves and Debris:\n\n
+Prune and destroy infected leaves immediately to stop the disease from spreading.
+Keep the area around plants clean and free of fallen leaves.."
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+
+</RelativeLayout>
+</ScrollView>

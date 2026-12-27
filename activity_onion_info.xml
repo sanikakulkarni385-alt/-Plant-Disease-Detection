@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:scrollbars="vertical"
+android:background="@drawable/information"
+tools:context=".Onion_info">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+    <RelativeLayout
+        android:id="@+id/head"
+        android:layout_width="265dp"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+
+        <TextView
+            android:id="@+id/txt"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingLeft="60dp"
+            android:paddingTop="11dp"
+            android:text="Onion"
+            android:textColor="@color/black"
+            android:textSize="24dp"
+            android:textStyle="bold" />
+
+
+    </RelativeLayout>
+
+
+    <ImageView
+        android:id="@+id/vi"
+        android:layout_width="108dp"
+        android:layout_height="92dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="54dp"
+        android:src="@drawable/onion"/>
+
+    <TextView
+        android:id="@+id/txt1"
+        android:layout_width="366dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/vi"
+        android:paddingLeft="18dp"
+        android:text="Disease caused in onion plant :\n\n1] Downy Mildew\n"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="374dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt1"
+        android:layout_marginTop="-10dp"
+        android:padding="18dp"
+        android:text="Cause :\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="wrap_content"
+        android:layout_height="137dp"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="-53dp"
+        android:padding="18dp"
+        android:text="Cause: Peronospora destructor (fungus)
+
+Symptoms: Pale yellow patches on leaves, purple mold growth."
+
+        android:textSize="17dp" />
+
+
+    <ImageView
+        android:id="@+id/img"
+        android:layout_width="375dp"
+        android:layout_height="194dp"
+        android:layout_below="@+id/txt3"
+        android:layout_marginTop="6dp"
+        android:src="@drawable/downymildew" />
+
+    <TextView
+        android:id="@+id/txt6"
+        android:layout_width="360dp"
+        android:layout_height="66dp"
+        android:layout_below="@+id/img"
+        android:layout_marginTop="7dp"
+        android:padding="18dp"
+        android:text="2] Fusarium Basal Rot
+ \n"
+        android:textColor="@color/black"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt7"
+        android:layout_width="364dp"
+        android:layout_height="54dp"
+        android:layout_below="@+id/txt6"
+        android:layout_marginTop="-27dp"
+        android:padding="18dp"
+        android:text=" Cause : \n"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt8"
+        android:layout_width="wrap_content"
+        android:layout_height="96dp"
+        android:layout_below="@+id/txt7"
+        android:layout_marginTop="-25dp"
+        android:padding="18dp"
+        android:text="Cause: Fusarium oxysporum (fungus)
+
+Symptoms: Yellowing, wilting, root rot."
+        android:textColor="@color/black"
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img1"
+        android:layout_width="393dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt8"
+        android:layout_marginTop="9dp"
+        android:src="@drawable/fusariumrot" />
+
+    <Button
+        android:id="@+id/b1"
+        android:layout_width="374dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/img1"
+        android:layout_marginTop="10dp"
+        android:text="view preventions"
+        android:textSize="17dp" />
+
+
+</RelativeLayout>
+</ScrollView>

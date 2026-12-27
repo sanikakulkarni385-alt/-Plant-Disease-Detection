@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+    android:background="@drawable/information"
+android:scrollbars="vertical"
+    tools:context=".hibiscus">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+
+    <RelativeLayout
+        android:id="@+id/head"
+        android:layout_width="212dp"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+
+        <TextView
+            android:id="@+id/txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="60dp"
+            android:paddingTop="11dp"
+            android:text="Hibiscus"
+            android:textColor="@color/black"
+            android:textSize="24dp"
+            android:textStyle="bold" />
+
+
+    </RelativeLayout>
+
+    <ImageView
+        android:id="@+id/vi"
+        android:layout_width="108dp"
+        android:layout_height="92dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="54dp"
+        android:src="@drawable/flower2" />
+
+    <TextView
+        android:id="@+id/txt1"
+        android:layout_width="366dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/vi"
+        android:paddingLeft="18dp"
+        android:text="Disease caused in hibiscus  plant :\n\n1]Black spot:\n"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="374dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt1"
+        android:layout_marginTop="-10dp"
+        android:padding="18dp"
+        android:text="Cause :\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="wrap_content"
+        android:layout_height="177dp"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="-53dp"
+        android:padding="18dp"
+        android:text=" Black Spot on hibiscus is caused by a fungal disease, primarily by the pathogen Diplocarpon rosae. This disease is most commonly seen in hibiscus plants, and it thrives in conditions of high humidity and poor air circulation. \n"
+        android:textSize="17dp" />
+
+    <TextView
+        android:id="@+id/txt4"
+        android:layout_width="377dp"
+        android:layout_height="65dp"
+        android:layout_below="@+id/txt3"
+        android:layout_marginTop="-31dp"
+        android:padding="18dp"
+        android:text="Symptoms:\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt4"
+        android:layout_marginTop="-35dp"
+        android:padding="18dp"
+        android:text="1]Black Spots on Leaves:\nSmall, round black spots (2–12 mm) appear on the upper surface of leaves.
+The spots often have irregular or fringed edges.\n2]Yellowing of Leaves (Chlorosis)
+
+Surrounding leaf tissue turns yellow as the infection spreads.
+This leads to premature leaf drop.\n3]Leaf Drop (Defoliation)
+
+Infected leaves fall off prematurely, even before they fully turn yellow.
+Severe cases can lead to almost complete defoliation, weakening the plant."
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img"
+        android:layout_width="393dp"
+        android:layout_height="207dp"
+        android:layout_below="@+id/txt5"
+        android:src="@drawable/hibiscusd1"
+        />
+
+    <TextView
+        android:id="@+id/txt6"
+        android:layout_width="360dp"
+        android:layout_height="66dp"
+        android:layout_below="@+id/img"
+        android:layout_marginTop="7dp"
+        android:padding="18dp"
+        android:text="2] Hibiscus Wilt \n"
+        android:textColor="@color/black"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt7"
+        android:layout_width="364dp"
+        android:layout_height="54dp"
+        android:layout_below="@+id/txt6"
+        android:layout_marginTop="-27dp"
+        android:padding="18dp"
+        android:text=" Cause : \n"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt7"
+        android:layout_marginTop="-25dp"
+        android:padding="18dp"
+        android:text="This soil-borne fungus infects the plant's vascular system, blocking water and nutrient transport.
+It thrives in warm, moist soil conditions and spreads through infected soil, tools, or water. \n"
+        android:textColor="@color/black"
+        android:textSize="17dp" />
+
+    <TextView
+        android:id="@+id/txt9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt8"
+        android:layout_marginTop="-28dp"
+        android:padding="18dp"
+        android:text="Symptoms:\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt9"
+        android:layout_marginTop="-33dp"
+        android:text="1]Brown or Dark Streaks Inside the Stem:\n
+When you cut an infected stem, you may see dark brown streaks inside (vascular discoloration).
+This is a key sign of Fusarium infection, as the fungus blocks water flow.\n
+2]Leaf Drop and Stunted Growth:\nAffected leaves may shrivel and fall off prematurely.
+The plant may stop growing or appear weak.\n
+3]Stem Wilting and Dieback:\n
+Stems may soften and wilt from the top down.
+Infected stems may crack or collapse, leading to complete plant death.\n"
+        android:textColor="@color/black"
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img1"
+        android:layout_width="358dp"
+        android:layout_height="233dp"
+        android:layout_below="@+id/txt10"
+        android:layout_marginTop="-12dp"
+        android:src="@drawable/hibiscusd2" />
+
+    <Button
+        android:id="@+id/btn"
+        android:layout_width="356dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/img1"
+        android:layout_marginTop="10dp"
+        android:text="view preventions"
+        android:textSize="17dp" />
+
+
+</RelativeLayout>
+</ScrollView>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical"
+    android:background="@drawable/prevention">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+
+        <RelativeLayout
+            android:id="@+id/txt1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="72dp"
+                android:layout_centerHorizontal="true"
+                android:text="PREVENTION"
+                android:textColor="@color/black"
+                android:paddingTop="14dp"
+                android:textSize="20dp"
+                android:textStyle="bold"/>
+        </RelativeLayout>
+
+        <com.denzcoskun.imageslider.ImageSlider
+            android:id="@+id/image_slider"
+            android:layout_width="414dp"
+            android:layout_height="201dp"
+            android:layout_below="@+id/txt1"
+            android:layout_marginTop="7dp"
+            app:iss_auto_cycle="true"
+            app:iss_delay="1000"
+            app:iss_period="1000"
+            app:iss_text_align="CENTER" />
+
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="362dp"
+            android:layout_height="25dp"
+            android:layout_below="@+id/image_slider"
+            android:layout_marginTop="49dp"
+            android:text=" Preventions for Lily Leaf Spot disease "
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="wrap_content"
+            android:layout_height="514dp"
+            android:layout_below="@+id/txt2"
+            android:layout_marginTop="18dp"
+            android:text="\n\n1] Proper Spacing:\n\n
+Space lilies adequately to allow for good air circulation, reducing humidity around the plant and preventing moisture from staying on the leaves.\n\n
+2]Avoid Overhead Watering:\n\n
+Water lilies at the base of the plant to avoid splashing water onto the leaves, which can spread fungal spores. Drip irrigation is ideal.\n\n
+3]Remove Infected Plant Material:\n\n
+Regularly inspect plants and remove infected leaves, flowers, and plant debris. Dispose of the removed material away from the garden to prevent the spread of the disease.
+
+"
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="367dp"
+            android:layout_height="57dp"
+            android:layout_below="@+id/txt3"
+            android:layout_marginTop="-105dp"
+            android:text=" Preventions for Botrytis Blight disease "
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt5"
+            android:layout_width="392dp"
+            android:layout_height="449dp"
+            android:layout_below="@+id/txt4"
+            android:layout_marginTop="-16dp"
+            android:text="1] Improve Air Circulation:\n\n
+Space lilies adequately and prune regularly to ensure proper airflow. Good circulation helps reduce humidity around the plant, making it less favorable for fungal growth.\n\n
+2]Avoid Overhead Watering:\n\n
+Water lilies at the base using drip irrigation to prevent water from splashing onto the leaves and flowers, which can spread fungal spores.\n\n
+3]Remove Infected Plant Material:\n\n
+Regularly inspect and remove any infected flowers, leaves, or stems that show signs of Botrytis blight."
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+
+    </RelativeLayout>
+</ScrollView>

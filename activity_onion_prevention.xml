@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:scrollbars="vertical"
+tools:context=".Onion_prevention"
+    android:background="@drawable/prevention">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+    <RelativeLayout
+        android:id="@+id/txt1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="72dp"
+            android:layout_centerHorizontal="true"
+            android:text="PREVENTION"
+            android:textColor="@color/black"
+            android:paddingTop="14dp"
+            android:textSize="20dp"
+            android:textStyle="bold"/>
+
+    </RelativeLayout>
+
+    <com.denzcoskun.imageslider.ImageSlider
+        android:id="@+id/image_slider"
+        android:layout_width="414dp"
+        android:layout_height="201dp"
+        android:layout_below="@+id/txt1"
+        android:layout_marginTop="13dp"
+        app:iss_auto_cycle="true"
+        app:iss_delay="1000"
+        app:iss_period="1000"
+        app:iss_text_align="CENTER" />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="362dp"
+        android:layout_height="25dp"
+        android:layout_below="@+id/image_slider"
+        android:text=" Preventions for Downy Mildew  "
+
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="381dp"
+        android:layout_height="172dp"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="-16dp"
+        android:text="\n\nGrow onions in well-ventilated areas with plenty of sunlight.\n
+
+Rotate crops every 3–4 years.
+
+Use drip irrigation to keep leaves dry.\n
+
+Apply fungicides like copper-based sprays preventatively."
+
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+    <TextView
+        android:id="@+id/txt4"
+        android:layout_width="373dp"
+        android:layout_height="42dp"
+        android:layout_below="@+id/txt3"
+        android:layout_marginTop="4dp"
+        android:text=" Preventions for Fusarium Basal Rot  :"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt5"
+        android:layout_width="388dp"
+        android:layout_height="411dp"
+        android:layout_below="@+id/txt4"
+        android:layout_marginTop="-30dp"
+        android:text="\n\nUse resistant onion varieties such as ‘Red Wing’ or ‘Candy.’\n
+
+Ensure soil is well-drained and avoid overwatering.
+
+Remove and destroy infected plants immediately"
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+
+</RelativeLayout>
+</ScrollView>

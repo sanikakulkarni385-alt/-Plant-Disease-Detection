@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+    android:background="@drawable/information"
+android:scrollbars="vertical">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+    <RelativeLayout
+        android:id="@+id/head"
+        android:layout_width="212dp"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+
+        <TextView
+            android:id="@+id/txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="60dp"
+            android:paddingTop="11dp"
+            android:text="Chikoo"
+            android:textColor="@color/black"
+            android:textSize="24dp"
+            android:textStyle="bold" />
+
+
+    </RelativeLayout>
+
+    <ImageView
+        android:id="@+id/vi"
+        android:layout_width="108dp"
+        android:layout_height="92dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="28dp"
+        android:src="@drawable/chikooh" />
+
+    <TextView
+        android:id="@+id/txt1"
+        android:layout_width="374dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/vi"
+        android:layout_marginTop="0dp"
+        android:paddingLeft="18dp"
+        android:text="Disease caused in chikoo plant :\n\n1] Leaf Spot Disease (Cercospora spp.)\n"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="374dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt1"
+        android:layout_marginTop="-10dp"
+        android:padding="18dp"
+        android:text="Cause :\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="wrap_content"
+        android:layout_height="176dp"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="-53dp"
+        android:padding="18dp"
+        android:text="Caused by Cercospora fungi, which thrive in humid and wet conditions.\nSpreads through wind, rain, and infected plant debris.\nPoor air circulation and excessive moisture promote the disease."
+
+        android:textSize="17dp" />
+
+    <TextView
+        android:id="@+id/txt4"
+        android:layout_width="374dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt3"
+        android:layout_marginTop="-31dp"
+        android:padding="18dp"
+        android:text="Symptoms:\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt4"
+        android:layout_marginTop="-35dp"
+        android:padding="18dp"
+        android:text="Small, dark brown or black circular spots appear on leaves.\nSpots may increase in size, merge, and lead to leaf yellowing and premature fall.\nIn severe cases, defoliation can reduce fruit production."
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img"
+        android:layout_width="393dp"
+        android:layout_height="207dp"
+        android:layout_below="@+id/txt5"
+        android:src="@drawable/leafspotc"
+        />
+
+    <TextView
+        android:id="@+id/txt6"
+        android:layout_width="360dp"
+        android:layout_height="66dp"
+        android:layout_below="@+id/img"
+        android:layout_marginTop="7dp"
+        android:padding="18dp"
+        android:text="2] Gummosis \n"
+        android:textColor="@color/black"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt7"
+        android:layout_width="364dp"
+        android:layout_height="54dp"
+        android:layout_below="@+id/txt6"
+        android:layout_marginTop="-27dp"
+        android:padding="18dp"
+        android:text=" Cause : \n"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt7"
+        android:layout_marginTop="-25dp"
+        android:padding="18dp"
+        android:text="Fungal pathogens such as Phytophthora or Botryodiplodia.\nOverwatering and poor soil drainage encourage fungal growth.\nWounds from pruning or mechanical damage allow infection to enter."
+        android:textColor="@color/black"
+        android:textSize="17dp" />
+
+    <TextView
+        android:id="@+id/txt9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt8"
+        android:layout_marginTop="-28dp"
+        android:padding="18dp"
+        android:text="Symptoms:\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt9"
+        android:layout_marginTop="-25dp"
+        android:text=" Symptoms:\n1]Oozing of sticky, amber-colored gum from the bark.\nCracks, lesions, or dark patches on the trunk and branches.\nWilting and yellowing of leaves.\nIn severe cases, branch dieback and reduced fruit yield."
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img1"
+        android:layout_width="381dp"
+        android:layout_height="163dp"
+        android:layout_below="@+id/txt10"
+        android:layout_marginTop="26dp"
+        android:src="@drawable/gummosis" />
+
+    <Button
+        android:id="@+id/b1"
+        android:layout_width="372dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/img1"
+        android:layout_marginTop="26dp"
+        android:text="view preventions"
+        android:textSize="17dp" />
+
+
+</RelativeLayout>
+</ScrollView>

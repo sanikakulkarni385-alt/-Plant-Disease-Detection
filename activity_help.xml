@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bgg1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <RelativeLayout
+            android:id="@+id/head"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="72dp"
+                android:layout_centerHorizontal="true"
+                android:text="Help and Support"
+                android:textColor="@color/black"
+                android:textSize="30dp"
+                android:textStyle="bold"/>
+
+
+
+
+        </RelativeLayout>
+
+
+        <!-- Help Title -->
+
+
+        <!-- How to Use Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How to Use Our App"
+            android:textSize="20sp"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:paddingTop="10dp"
+            android:paddingBottom="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Open the app and tap 'Take a Picture' on the home screen."
+            android:textSize="16sp"
+            android:textColor="@android:color/black"
+            android:paddingBottom="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Capture an image of the plant leaf using the camera."
+            android:textSize="16sp"
+            android:textColor="@android:color/black"
+            android:paddingBottom="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. The app will analyze the image and display the detected disease."
+            android:textSize="16sp"
+            android:textColor="@android:color/black"
+            android:paddingBottom="5dp"/>
+
+
+        <!-- FAQ Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Frequently Asked Questions (FAQs)"
+            android:textSize="20sp"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:paddingTop="10dp"
+            android:paddingBottom="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q: How do I scan a plant?\nA: Click on the 'Scan Plant Disease' button on the home screen and capture an image."
+            android:textSize="16sp"
+            android:textColor="@android:color/black"
+            android:paddingBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q: What types of plant diseases can this app detect?\nA: The app detects common plant diseases based on captured images."
+            android:textSize="16sp"
+            android:textColor="@android:color/black"
+            android:paddingBottom="10dp"/>
+
+        <!-- Contact Support Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contact Support"
+            android:textSize="20sp"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:paddingTop="10dp"
+            android:paddingBottom="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Email: support@plantdetection.com"
+            android:textSize="16sp"
+            android:textColor="@android:color/black"
+            android:paddingBottom="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Phone: +123-456-7890"
+            android:textSize="16sp"
+            android:textColor="@android:color/black"
+            android:paddingBottom="10dp"/>
+
+
+    </LinearLayout>
+</ScrollView>

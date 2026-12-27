@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".Dahlia_info"
+    android:background="@drawable/information">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+        <RelativeLayout
+            android:id="@+id/head"
+            android:layout_width="265dp"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+
+            <TextView
+                android:id="@+id/txt"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:paddingLeft="60dp"
+                android:paddingTop="11dp"
+                android:text="Dahlia"
+                android:textColor="@color/black"
+                android:textSize="24dp"
+                android:textStyle="bold" />
+
+
+        </RelativeLayout>
+
+        <ImageView
+            android:id="@+id/vi"
+            android:layout_width="108dp"
+            android:layout_height="92dp"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="43dp"
+            android:src="@drawable/dahlia" />
+
+        <TextView
+            android:id="@+id/txt1"
+            android:layout_width="366dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/vi"
+            android:paddingLeft="18dp"
+            android:text="Disease caused in dahlia flower :\n\n1] Powdery Mildew: \n"
+            android:textSize="17dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="374dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt1"
+            android:layout_marginTop="-10dp"
+            android:padding="18dp"
+            android:text="Cause :\n"
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="392dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt2"
+            android:layout_marginTop="-53dp"
+            android:padding="18dp"
+            android:text="This fungal disease causes a white, powdery coating on the leaves, stems, and sometimes flowers. It can lead to leaf curling, distortion, and reduced flowering, especially in humid conditions.\n"
+            android:textSize="17dp" />
+
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="377dp"
+            android:layout_height="65dp"
+            android:layout_below="@+id/txt3"
+            android:layout_marginTop="-31dp"
+            android:padding="18dp"
+            android:text="Symptoms:\n"
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt4"
+            android:layout_marginTop="-35dp"
+            android:padding="18dp"
+            android:text="1]White, Powdery Coating: A key symptom is the appearance of a white or grayish powdery substance on the surface of leaves, stems, and flower buds.\n
+2]Leaf Curling: Infected leaves may curl or distort, becoming brittle and twisted in shape.\n
+3]Stunted Growth: The overall growth of the rose plant may be stunted, and new shoots may be weakened.\n"
+            android:textSize="17dp" />
+
+        <ImageView
+            android:id="@+id/img"
+            android:layout_width="393dp"
+            android:layout_height="207dp"
+            android:layout_below="@+id/txt5"
+            android:src="@drawable/powdery"
+            />
+
+        <TextView
+            android:id="@+id/txt6"
+            android:layout_width="360dp"
+            android:layout_height="66dp"
+            android:layout_below="@+id/img"
+            android:layout_marginTop="7dp"
+            android:padding="18dp"
+            android:text="2]Verticillium Wilt:\n"
+            android:textColor="@color/black"
+            android:textSize="17dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt7"
+            android:layout_width="364dp"
+            android:layout_height="54dp"
+            android:layout_below="@+id/txt6"
+            android:layout_marginTop="-27dp"
+            android:padding="18dp"
+            android:text=" Cause : \n"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt8"
+            android:layout_width="wrap_content"
+            android:layout_height="117dp"
+            android:layout_below="@+id/txt7"
+            android:layout_marginTop="-25dp"
+            android:padding="18dp"
+            android:text=" Caused by the soil-borne fungus Verticillium dahliae, this disease leads to yellowing and wilting of lower leaves, stunted growth, and brown discoloration in the vascular tissue of stems. It can eventually cause plant death if not managed.\n"
+            android:textColor="@color/black"
+            android:textSize="17dp" />
+
+        <TextView
+            android:id="@+id/txt9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt8"
+            android:layout_marginTop="-28dp"
+            android:padding="18dp"
+            android:text="Symptoms:\n"
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt10"
+            android:layout_width="wrap_content"
+            android:layout_height="264dp"
+            android:layout_below="@+id/txt9"
+            android:layout_marginTop="-33dp"
+            android:text="1]Yellowing of lower leaves, often starting on one side of the plant\n
+2]Wilting of leaves and stems, especially during the heat of the day\n
+3]Stunted growth and reduced vigor\n
+4]Brown or dark discoloration in the vascular tissue inside stems when cut open\n"
+            android:textColor="@color/black"
+            android:textSize="17dp" />
+
+        <ImageView
+            android:id="@+id/img1"
+            android:layout_width="393dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txt10"
+            android:layout_marginTop="-12dp"
+            android:src="@drawable/verticillium" />
+
+        <Button
+            android:id="@+id/b1"
+            android:layout_width="374dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/img1"
+            android:layout_marginTop="13dp"
+            android:text="view preventions"
+            android:textSize="17dp" />
+
+
+    </RelativeLayout>
+</ScrollView>

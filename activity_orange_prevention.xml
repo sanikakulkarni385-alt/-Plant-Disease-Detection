@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+
+        <RelativeLayout
+            android:id="@+id/txt1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="72dp"
+                android:layout_centerHorizontal="true"
+                android:text="PREVENTION"
+                android:textColor="@color/black"
+                android:paddingTop="14dp"
+                android:textSize="20dp"
+                android:textStyle="bold"/>
+
+        </RelativeLayout>
+
+
+        <com.denzcoskun.imageslider.ImageSlider
+            android:id="@+id/image_slider"
+            android:layout_width="wrap_content"
+            android:layout_height="173dp"
+            android:layout_below="@+id/txt1"
+            android:layout_marginTop="6dp"
+            app:iss_auto_cycle="true"
+            app:iss_delay="1000"
+            app:iss_period="1000"
+            app:iss_text_align="CENTER" />
+
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="362dp"
+            android:layout_height="25dp"
+            android:layout_below="@+id/image_slider"
+            android:text=" Preventions for Citrus Canker disease "
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="wrap_content"
+            android:layout_height="420dp"
+            android:layout_below="@+id/txt2"
+            android:layout_marginTop="-14dp"
+            android:text="\n\n1]Cultural Practices:\n\nPlant disease-resistant citrus varieties.Prune infected branches and destroy them to prevent spread.Disinfect pruning tools with a bleach solution (1:10 ratio) after use.
+
+Ensure proper spacing for good airflow and reduce humidity.\n\n
+2]Chemical Control:\n\n
+Apply copper-based bactericides (Copper oxychloride, Bordeaux mixture) as a preventive spray.
+Use streptomycin sulfate or kasugamycin sprays for bacterial suppression.\n\n
+3]Organic Control:\n\n
+Neem oil spray (5ml per liter of water) helps reduce bacterial spread.
+Use a mixture of baking soda (1 tsp) + mild soap + water to prevent infection."
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="373dp"
+            android:layout_height="42dp"
+            android:layout_below="@+id/txt3"
+            android:layout_marginTop="4dp"
+            android:text=" Preventions for Root Rot disease "
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt5"
+            android:layout_width="wrap_content"
+            android:layout_height="454dp"
+            android:layout_below="@+id/txt4"
+            android:layout_marginTop="-36dp"
+            android:text="\n\n1]Cultural Practices:\n\nEnsure well-drained soil and avoid waterlogging.Improve airflow around the roots by mulching with organic matter (straw, dry leaves).Avoid excessive watering, especially in humid conditions.\n\n
+2]Chemical Control:\n\n
+Apply Bordeaux mixture (1%) or copper-based fungicides to prevent fungal growth.
+Use metalaxyl or phosphonate-based fungicides as soil drenches to control root infections.\n\n
+3]Organic Control:\n\n
+Apply neem cake or Trichoderma-based biofungicides to soil.
+Spray with a mixture of garlic extract (5ml) + water (1L) "
+
+
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+
+    </RelativeLayout>
+</ScrollView>

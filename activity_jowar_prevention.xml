@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical"
+    android:background="@drawable/prevention"
+    tools:context=".Jowar_prevention">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+
+        <RelativeLayout
+            android:id="@+id/txt1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="72dp"
+                android:layout_centerHorizontal="true"
+                android:text="PREVENTION"
+                android:textColor="@color/black"
+                android:paddingTop="14dp"
+                android:textSize="20dp"
+                android:textStyle="bold"/>
+
+        </RelativeLayout>
+
+
+        <com.denzcoskun.imageslider.ImageSlider
+            android:id="@+id/image_slider"
+            android:layout_width="wrap_content"
+            android:layout_height="172dp"
+            android:layout_below="@+id/txt1"
+            android:layout_marginTop="11dp"
+            app:iss_auto_cycle="true"
+            app:iss_delay="1000"
+            app:iss_period="1000"
+            app:iss_text_align="CENTER" />
+
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="380dp"
+            android:layout_height="21dp"
+            android:layout_below="@+id/image_slider"
+            android:layout_marginTop="8dp"
+            android:text=" Preventions for Grain Mold disease "
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="wrap_content"
+            android:layout_height="472dp"
+            android:layout_below="@+id/txt2"
+            android:layout_marginTop="7dp"
+            android:text="\n\n1]  Use Resistant Varieties:\n\n
+Plant resistant or tolerant varieties of jowar that are less prone to mold infections.
+Some varieties are bred specifically to resist fungal infections and are less likely to develop mold under unfavorable conditions.\n\n
+2] Timely Harvesting:\n\n
+Harvest early when grains are fully mature but still dry.
+Avoid delaying harvest, especially in humid or rainy conditions, as this increases the risk of fungal contamination.
+Cut the plants before the onset of excessive rain or high humidity to minimize exposure to mold spores.\n\n
+3] Crop Rotation:\n\n
+Rotate crops with non-cereal crops (like legumes or legumes) to reduce fungal inoculum buildup in the soil.
+Avoid continuous jowar planting (monocropping), which increases disease pressure in the soil over time."
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="360dp"
+            android:layout_height="34dp"
+            android:layout_below="@+id/txt3"
+            android:text=" Preventions forSorghum Rust disease "
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt5"
+            android:layout_width="394dp"
+            android:layout_height="497dp"
+            android:layout_below="@+id/txt4"
+            android:layout_marginTop="4dp"
+            android:text="\n\n1] Field Sanitation:\n\n
+Remove infected plant debris: After harvest, collect and destroy infected plant material to minimize the risk of spores overwintering and infecting new crops.
+Clean your tools: Disinfect farm tools to prevent the spread of spores from one field to another.\n\n
+2] Improve Air Circulation:\n\n
+Proper spacing: Space plants adequately to ensure good air circulation, reducing the humidity around plants. This will help to dry off any moisture on the leaves and reduce the chances of rust development.
+Prune excess growth to ensure airflow and prevent dense canopy conditions where moisture can accumulate.\n\n
+3] Control Weeds:\n\n
+Control grass weeds in and around the sorghum field, as they can harbor the rust pathogen and act as a reservoir for the disease."
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+
+    </RelativeLayout>
+</ScrollView>

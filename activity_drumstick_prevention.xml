@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+    android:background="@drawable/prevention"
+android:scrollbars="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+
+        <RelativeLayout
+            android:id="@+id/txt1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="72dp"
+                android:layout_centerHorizontal="true"
+                android:text="PREVENTION"
+                android:textColor="@color/black"
+                android:paddingTop="14dp"
+                android:textSize="20dp"
+                android:textStyle="bold"/>
+
+        </RelativeLayout>
+
+
+        <com.denzcoskun.imageslider.ImageSlider
+
+            android:id="@+id/image_slider"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="205dp"
+
+            app:iss_auto_cycle="true"
+
+            app:iss_delay="1000"
+
+            app:iss_period="1000"
+
+            app:iss_text_align="CENTER" />
+
+        <TextView
+
+            android:id="@+id/txt2"
+
+            android:layout_width="381dp"
+
+            android:layout_height="wrap_content"
+
+            android:layout_below="@+id/image_slider"
+
+            android:layout_marginTop="121dp"
+
+            android:text=" Preventions for Leaf Spot disease "
+
+            android:textColor="@color/black"
+
+            android:textSize="16dp"
+
+            android:textStyle="bold" />
+
+        <TextView
+
+            android:id="@+id/txt3"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="330dp"
+
+            android:layout_below="@+id/txt2"
+
+            android:layout_marginTop="47dp"
+
+            android:text="\n\n1] Use Free Seeds and Plants :\n\nAlways source high-quality, certified disease-free seeds or seedlings to prevent infections from the start.\n\n2] Maintain Proper Spacing and Air Circulation:\n\n
+             Space plants adequately (at least 3–4 feet apart) to allow good air circulation and reduce humidity, which favors fungal growth.\n\n
+             3] Avoid Overhead Watering:\n\nWater at the base of the plant instead of from above to prevent prolonged leaf wetness, which encourages fungal and bacterial infections."
+
+            android:textColor="@color/black"
+
+            android:textSize="16dp" />
+
+
+        <TextView
+
+            android:id="@+id/txt4"
+
+            android:layout_width="373dp"
+
+            android:layout_height="42dp"
+
+            android:layout_below="@+id/txt3"
+
+            android:layout_marginTop="4dp"
+
+            android:text=" Preventions for root rot disease "
+
+            android:textColor="@color/black"
+
+            android:textSize="16dp"
+
+            android:textStyle="bold" />
+
+
+        <TextView
+
+            android:id="@+id/txt5"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:layout_below="@+id/txt4"
+
+            android:layout_marginTop="-41dp"
+
+            android:text="\n\n1]Soil and Water Management:\n\n
+                 Well-Draining Soil:\n Ensure the soil has good drainage; avoid clay-heavy or waterlogged soils.\n
+                 Raised Beds or Ridges: \nPlant drumsticks on raised beds or ridges to improve water drainage.\n
+                 Avoid Overwatering:\n Water only when necessary, as excessive moisture promotes fungal growth.\n\n2] Proper Planting Practices:\n\n
+                 Seed Selection: \nUse disease-free and certified seeds.\nSpacing: \nMaintain adequate spacing between plants to improve air circulation and reduce humidity.\nCrop Rotation: \nAvoid planting drumsticks in the same location repeatedly to prevent pathogen buildup.\n\n
+                 3] Soil Treatment:\n\nSolarization:\n Before planting, cover the soil with a plastic sheet for 4–6 weeks under the sun to kill pathogens.\nOrganic Matter:\n Add compost, neem cake, or well-decomposed manure to improve soil health.\nBiocontrol Agents: Apply Trichoderma harzianum or Pseudomonas fluorescens to suppress fungal pathogens."
+
+            android:textColor="@color/black"
+
+            android:textSize="16dp" />
+    </RelativeLayout>
+</ScrollView>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+        <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+    android:background="@drawable/information"
+            android:scrollbars="vertical"
+    tools:context=".sunflower">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="18dp">
+
+                <RelativeLayout
+                    android:id="@+id/head"
+                    android:layout_width="212dp"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:id="@+id/backarrow"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:src="@drawable/baseline_arrow_back_24" />
+
+                    <TextView
+                        android:id="@+id/txt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingLeft="60dp"
+                        android:paddingTop="11dp"
+                        android:text="Sunflower"
+                        android:textColor="@color/black"
+                        android:textSize="24dp"
+                        android:textStyle="bold" />
+
+
+                </RelativeLayout>
+
+
+
+                <ImageView
+                    android:id="@+id/vi"
+                    android:layout_width="108dp"
+                    android:layout_height="92dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginRight="54dp"
+                    android:src="@drawable/flower1" />
+
+                <TextView
+                    android:id="@+id/txt1"
+                    android:layout_width="366dp"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/vi"
+                    android:paddingLeft="18dp"
+                    android:text="Disease caused in sunflower plant :\n\n1Rust:\n"
+                    android:textSize="17dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt2"
+                    android:layout_width="374dp"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/txt1"
+                    android:layout_marginTop="-10dp"
+                    android:padding="18dp"
+                    android:text="Cause :\n"
+                    android:textColor="@color/black"
+                    android:textSize="16dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt3"
+                    android:layout_width="389dp"
+                    android:layout_height="325dp"
+                    android:layout_below="@+id/txt2"
+                    android:layout_marginTop="-53dp"
+                    android:padding="18dp"
+                    android:text="Rust in sunflower plants is caused by the fungal pathogen Puccinia helianthi. This fungus thrives in warm and humid conditions, spreading through windborne spores that infect leaves, stems, and other plant parts. The disease begins when the spores land on the plant surface and germinate under favorable conditions, typically during periods of high humidity or prolonged leaf wetness. Once the fungus establishes itself, it forms pustules that release more spores, continuing the cycle of infection. \n"
+                    android:textSize="17dp" />
+
+                <TextView
+                    android:id="@+id/txt4"
+                    android:layout_width="377dp"
+                    android:layout_height="65dp"
+                    android:layout_below="@+id/txt3"
+                    android:layout_marginTop="-31dp"
+                    android:padding="18dp"
+                    android:text="Symptoms:\n"
+                    android:textColor="@color/black"
+                    android:textSize="16dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/txt4"
+                    android:layout_marginTop="-35dp"
+                    android:padding="18dp"
+                    android:text="1]Early Symptoms:\nSmall, yellowish spots appear on the upper surface of leaves.
+Tiny, raised orange to reddish-brown pustules (uredinia) develop on the underside of leaves.\n2]Progressive Symptoms:\nPustules enlarge and may spread to stems and petioles.
+Leaves turn yellow and dry prematurely, leading to defoliation.
+In severe cases, pustules become dark brown to black as the fungus produces teliospores.\n3]Effects on Plant:
+Reduced seed filling and poor-quality seeds.
+Weakened plants due to excessive leaf loss.
+If severe, it can cause yield losses of up to 50%."
+                    android:textSize="17dp" />
+
+                <ImageView
+                    android:id="@+id/img"
+                    android:layout_width="393dp"
+                    android:layout_height="207dp"
+                    android:layout_below="@+id/txt5"
+                    android:src="@drawable/sunflowerd1"
+                    />
+
+                <TextView
+                    android:id="@+id/txt6"
+                    android:layout_width="360dp"
+                    android:layout_height="66dp"
+                    android:layout_below="@+id/img"
+                    android:layout_marginTop="7dp"
+                    android:padding="18dp"
+                    android:text="2] Charcol rot\n"
+                    android:textColor="@color/black"
+                    android:textSize="17dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt7"
+                    android:layout_width="364dp"
+                    android:layout_height="54dp"
+                    android:layout_below="@+id/txt6"
+                    android:layout_marginTop="-27dp"
+                    android:padding="18dp"
+                    android:text=" Cause : \n"
+                    android:textSize="16dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="309dp"
+                    android:layout_below="@+id/txt7"
+                    android:layout_marginTop="-25dp"
+                    android:padding="18dp"
+                    android:text="Charcoal rot in sunflower is caused by the soil-borne fungus Macrophomina phaseolina. This pathogen thrives in hot, dry conditions and typically infects plants when they are stressed, especially due to drought or poor soil moisture. The fungus enters through the roots and spreads inside the plant, blocking water and nutrient transport, leading to wilting and eventual plant death. It produces small, black fungal structures called microsclerotia, which survive in soil and plant debris for long periods, allowing the disease to persist and infect new crops. \n"
+                    android:textColor="@color/black"
+                    android:textSize="17dp" />
+
+                <TextView
+                    android:id="@+id/txt9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/txt8"
+                    android:layout_marginTop="-28dp"
+                    android:padding="18dp"
+                    android:text="Symptoms:\n"
+                    android:textColor="@color/black"
+                    android:textSize="16dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/txt9"
+                    android:layout_marginTop="-33dp"
+                    android:text="1]Stunted growth and poor overall plant development.\n2]Yellowing and drying up of the lower leaves.\n3]Dark, sunken lesions or streaks on the stem, especially near or just above the soil line.\n4]Blackened, charred appearance of the stem, giving the disease its name.\n"
+                    android:textColor="@color/black"
+                    android:textSize="17dp" />
+
+                <ImageView
+                    android:id="@+id/img1"
+                    android:layout_width="393dp"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/txt10"
+                    android:layout_marginTop="-12dp"
+                    android:src="@drawable/sunflowerd2" />
+
+                <Button
+                    android:id="@+id/button"
+                    android:layout_width="356dp"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/img1"
+                    android:layout_marginTop="10dp"
+                    android:text="view preventions"
+                    android:textSize="17dp" />
+
+
+            </RelativeLayout>
+        </ScrollView>

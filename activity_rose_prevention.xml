@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical"
+    android:background="@drawable/prevention"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".Rose_prevention">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+
+        <RelativeLayout
+            android:id="@+id/txt1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="72dp"
+                android:layout_centerHorizontal="true"
+                android:text="PREVENTION"
+                android:textColor="@color/black"
+                android:paddingTop="14dp"
+                android:textSize="20dp"
+                android:textStyle="bold"/>
+
+        </RelativeLayout>
+
+        <com.denzcoskun.imageslider.ImageSlider
+            android:id="@+id/image_slider"
+            android:layout_width="414dp"
+            android:layout_height="201dp"
+            android:layout_below="@+id/txt1"
+            android:layout_marginTop="9dp"
+            app:iss_auto_cycle="true"
+            app:iss_delay="1000"
+            app:iss_period="1000"
+            app:iss_text_align="CENTER" />
+
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="362dp"
+            android:layout_height="25dp"
+            android:layout_below="@+id/image_slider"
+            android:text=" Preventions for black spot disease "
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="wrap_content"
+            android:layout_height="514dp"
+            android:layout_below="@+id/txt2"
+            android:layout_marginTop="-29dp"
+            android:text="\n\n1] Proper Spacing and Pruning:\n\n
+Space roses adequately to allow air circulation and prune regularly to remove dead or diseased wood. This helps reduce humidity around the plant, making it less favorable for the fungus.\n\n
+2]Watering Practices:\n\n
+Avoid overhead watering, as it can splash fungal spores onto the leaves. Use drip irrigation or water at the base of the plant to keep leaves dry.\n\n
+3]Fungicide Application:\n\n
+Apply fungicides containing chlorothalonil, mancozeb, or copper-based fungicides. These should be applied regularly, especially during the growing season, and after rainfall."
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="367dp"
+            android:layout_height="57dp"
+            android:layout_below="@+id/txt3"
+            android:layout_marginTop="-105dp"
+            android:text=" Preventions for powder mildew  disease "
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt5"
+            android:layout_width="392dp"
+            android:layout_height="449dp"
+            android:layout_below="@+id/txt4"
+            android:layout_marginTop="-16dp"
+            android:text="1] Increase Sunlight Exposure:\n\n
+Plant roses in locations with good sunlight, as powdery mildew thrives in shaded and humid areas. Proper sunlight reduces the ideal conditions for the fungus.\n\n
+2]Maintain Good Garden Hygiene:\n\n
+Clean up fallen leaves, plant debris, and spent blooms to reduce the chances of fungal spores overwintering and infecting new growth.\n\n
+3]Improve Soil Drainage:\n\n
+Ensure that the soil drains well to avoid excess moisture around the roots, as poor drainage can weaken plants, making them more susceptible to fungal infections.
+"
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+
+    </RelativeLayout>
+</ScrollView>

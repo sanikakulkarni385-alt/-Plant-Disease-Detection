@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+    android:background="@drawable/information"
+android:scrollbars="vertical">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+
+    <RelativeLayout
+        android:id="@+id/head"
+        android:layout_width="265dp"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+
+        <TextView
+            android:id="@+id/txt"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingLeft="60dp"
+            android:paddingTop="11dp"
+            android:text="Lady Finger"
+            android:textColor="@color/black"
+            android:textSize="24dp"
+            android:textStyle="bold" />
+
+
+    </RelativeLayout>
+
+
+    <ImageView
+        android:id="@+id/vi"
+        android:layout_width="108dp"
+        android:layout_height="92dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="2dp"
+        android:src="@drawable/lady" />
+
+    <TextView
+        android:id="@+id/txt1"
+        android:layout_width="379dp"
+        android:layout_height="70dp"
+        android:layout_below="@+id/vi"
+        android:layout_marginTop="15dp"
+        android:paddingLeft="18dp"
+        android:text="Disease caused in ladyfinger plant :\n\n1] Powdery Mildew\n"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="374dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt1"
+        android:layout_marginTop="-10dp"
+        android:padding="18dp"
+        android:text="Cause :\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="-53dp"
+        android:padding="18dp"
+        android:text="Powdery mildew is caused by fungal pathogens such as Erysiphe cichoracearum or Leveillula taurica.It appears in warm and humid conditions, especially during late stages of plant growth.\n"
+        android:textSize="17dp" />
+
+    <TextView
+        android:id="@+id/txt4"
+        android:layout_width="377dp"
+        android:layout_height="65dp"
+        android:layout_below="@+id/txt3"
+        android:layout_marginTop="-10dp"
+        android:padding="18dp"
+        android:text="Symptoms:\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt4"
+        android:layout_marginTop="-35dp"
+        android:padding="18dp"
+        android:text="1] White, powdery fungal growth on leaves, stems, and pods.\n
+2] Infected leaves may curl, yellow, and eventually drop.\n
+3] Reduced photosynthesis due to fungal coverage, leading to stunted growth and lower yield.\n"
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img"
+        android:layout_width="393dp"
+        android:layout_height="185dp"
+        android:layout_below="@+id/txt5"
+        android:layout_marginTop="22dp"
+        android:src="@drawable/ladyd1" />
+
+    <TextView
+        android:id="@+id/txt6"
+        android:layout_width="378dp"
+        android:layout_height="63dp"
+        android:layout_below="@+id/img"
+        android:layout_marginTop="7dp"
+        android:padding="18dp"
+        android:text="2] Yellow Vein Mosaic Virus (YVMV)\n"
+        android:textColor="@color/black"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt7"
+        android:layout_width="364dp"
+        android:layout_height="54dp"
+        android:layout_below="@+id/txt6"
+        android:layout_marginTop="-27dp"
+        android:padding="18dp"
+        android:text=" Cause : \n"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt8"
+        android:layout_width="wrap_content"
+        android:layout_height="117dp"
+        android:layout_below="@+id/txt7"
+        android:layout_marginTop="-10dp"
+        android:padding="18dp"
+        android:text=" YVMV is a viral disease transmitted by the whitefly (Bemisia tabaci). It is one of the most devastating diseases for okra plants.\n"
+        android:textColor="@color/black"
+        android:textSize="17dp" />
+
+    <TextView
+        android:id="@+id/txt9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt8"
+        android:layout_marginTop="-24dp"
+        android:padding="18dp"
+        android:text="Symptoms:\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt10"
+        android:layout_width="wrap_content"
+        android:layout_height="134dp"
+        android:layout_below="@+id/txt9"
+        android:layout_marginTop="-33dp"
+        android:text="   1] Yellowing of veins on leaves, which later spreads to the entire leaf.\n
+ 2] Stunted plant growth with deformed and poorly developed fruits.\n
+ 3] Reduction in the quality and quantity of pods.\n"
+        android:textColor="@color/black"
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img1"
+        android:layout_width="385dp"
+        android:layout_height="193dp"
+        android:layout_below="@+id/txt10"
+        android:layout_marginTop="24dp"
+        android:src="@drawable/ladyd2" />
+
+    <Button
+        android:id="@+id/but"
+        android:layout_width="387dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/img1"
+        android:layout_marginTop="14dp"
+        android:text="view preventions"
+        android:textSize="17dp" />
+
+
+</RelativeLayout>
+</ScrollView>

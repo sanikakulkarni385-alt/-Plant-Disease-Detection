@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+    android:background="@drawable/information"
+android:scrollbars="vertical">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+
+    <RelativeLayout
+        android:id="@+id/head"
+        android:layout_width="212dp"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+
+        <TextView
+            android:id="@+id/txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="60dp"
+            android:paddingTop="11dp"
+            android:text="Orange"
+            android:textColor="@color/black"
+            android:textSize="24dp"
+            android:textStyle="bold" />
+
+
+    </RelativeLayout>
+
+
+    <ImageView
+        android:id="@+id/vi"
+        android:layout_width="108dp"
+        android:layout_height="92dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="54dp"
+        android:src="@drawable/orange" />
+
+    <TextView
+        android:id="@+id/txt1"
+        android:layout_width="393dp"
+        android:layout_height="70dp"
+        android:layout_below="@+id/vi"
+        android:paddingLeft="18dp"
+        android:text="Disease caused in Orange plant :\n\n1] Citrus Canke(Cercospora spp.)\n"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="374dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt1"
+        android:layout_marginTop="-10dp"
+        android:padding="18dp"
+        android:text="Cause :\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="wrap_content"
+        android:layout_height="176dp"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="-53dp"
+        android:padding="18dp"
+        android:text="Caused by the bacterium Xanthomonas axonopodis pv.\ncitri.Spreads through wind-driven rain, insects, birds, and contaminated toolsHigh humidity and warm temperatures promote bacterial growth."
+
+        android:textSize="17dp" />
+
+    <TextView
+        android:id="@+id/txt4"
+        android:layout_width="374dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt3"
+        android:layout_marginTop="-31dp"
+        android:padding="18dp"
+        android:text="Symptoms:\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt5"
+        android:layout_width="389dp"
+        android:layout_height="211dp"
+        android:layout_below="@+id/txt4"
+        android:layout_marginTop="-35dp"
+        android:padding="18dp"
+        android:text="Raised, corky, yellowish-brown lesions with water-soaked edges on leaves, stems, and fruits.\nLeaves may show yellow halos around the lesions.Infected fruits may drop prematurely, reducing yield.\nSevere infection leads to defoliation and branch dieback."
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img"
+        android:layout_width="383dp"
+        android:layout_height="197dp"
+        android:layout_below="@+id/txt5"
+        android:layout_marginTop="11dp"
+        android:src="@drawable/orangef" />
+
+    <TextView
+        android:id="@+id/txt6"
+        android:layout_width="389dp"
+        android:layout_height="64dp"
+        android:layout_below="@+id/img"
+        android:layout_marginTop="7dp"
+        android:padding="18dp"
+        android:text="2] Root Rot \n"
+        android:textColor="@color/black"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt7"
+        android:layout_width="378dp"
+        android:layout_height="55dp"
+        android:layout_below="@+id/txt6"
+        android:layout_marginTop="-27dp"
+        android:padding="18dp"
+        android:text=" Cause : \n"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt8"
+        android:layout_width="wrap_content"
+        android:layout_height="117dp"
+        android:layout_below="@+id/txt7"
+        android:layout_marginTop="-25dp"
+        android:padding="18dp"
+        android:text="Caused by the fungus Phytophthora spp., which thrives in waterlogged soil.\nPoor drainage and excessive irrigation increase the risk.Fungal spores spread through contaminated soil and water.."
+        android:textColor="@color/black"
+        android:textSize="17dp" />
+
+    <TextView
+        android:id="@+id/txt9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt8"
+        android:layout_marginTop="-28dp"
+        android:padding="18dp"
+        android:text="Symptoms:\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt10"
+        android:layout_width="wrap_content"
+        android:layout_height="134dp"
+        android:layout_below="@+id/txt9"
+        android:layout_marginTop="-33dp"
+        android:text=" Symptoms:\n1]Yellowing and wilting of leaves, starting from lower branches.\nRoot decay and dark, soft, mushy roots.Bark may show gumming  near the base.\nSevere infections lead to tree decline and death.."
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img1"
+        android:layout_width="378dp"
+        android:layout_height="160dp"
+        android:layout_below="@+id/txt10"
+        android:layout_marginTop="11dp"
+        android:src="@drawable/rootrot" />
+
+    <Button
+        android:id="@+id/b1"
+        android:layout_width="376dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/img1"
+        android:layout_marginTop="10dp"
+        android:text="view preventions"
+        android:textSize="17dp" />
+
+
+</RelativeLayout>
+</ScrollView>

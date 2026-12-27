@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".Lotus_prevention"
+    android:background="@drawable/prevention">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+
+        <RelativeLayout
+            android:id="@+id/txt1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="72dp"
+                android:layout_centerHorizontal="true"
+                android:text="PREVENTION"
+                android:textColor="@color/black"
+                android:paddingTop="14dp"
+                android:textSize="20dp"
+                android:textStyle="bold"/>
+        </RelativeLayout>
+
+        <com.denzcoskun.imageslider.ImageSlider
+            android:id="@+id/image_slider"
+            android:layout_width="414dp"
+            android:layout_height="201dp"
+            android:layout_below="@+id/txt1"
+            android:layout_marginTop="9dp"
+            app:iss_auto_cycle="true"
+            app:iss_delay="1000"
+            app:iss_period="1000"
+            app:iss_text_align="CENTER" />
+
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="362dp"
+            android:layout_height="25dp"
+            android:layout_below="@+id/image_slider"
+            android:text=" Preventions for lotus Rust disease "
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="wrap_content"
+            android:layout_height="514dp"
+            android:layout_below="@+id/txt2"
+            android:layout_marginTop="-29dp"
+            android:text="\n\n1]Remove Infected Plant Material:\n\n
+Regularly inspect lotus plants and remove any infected leaves or parts showing rust-colored pustules. Dispose of infected plant material away from the garden to prevent the spread of spores.\n\n2]Maintain Proper Spacing:\n\n
+Ensure that lotus plants are spaced adequately to allow good air circulation. This helps reduce humidity around the plant, which discourages the development of rust.\n\n
+3] Water Management:\n\n
+Avoid over-watering or waterlogging, as this creates an environment that favors fungal growth. Ensure that the lotus plants are grown in well-drained ponds or containers with proper water flow."
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="367dp"
+            android:layout_height="57dp"
+            android:layout_below="@+id/txt3"
+            android:layout_marginTop="-88dp"
+            android:text=" Preventions for Root Rot disease "
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt5"
+            android:layout_width="392dp"
+            android:layout_height="449dp"
+            android:layout_below="@+id/txt4"
+            android:layout_marginTop="-16dp"
+            android:text="1] Ensure Proper Drainage:\n\n
+Although lotus plants grow in water, it’s important that their rhizomes (underground stems) are not buried in thick, compacted, or poorly aerated soil. Use loose, well-aerated aquatic soil to prevent stagnant conditions that promote fungal growth.\n\n
+2]Avoid Overfeeding:\n\n
+Excessive use of fertilizers, especially high-nitrogen types, can damage roots and encourage rot. Use aquatic plant fertilizers in moderation and only as needed.\n\n
+3]Control Water Quality:\n\n
+Keep pond or container water clean. Avoid letting organic matter like fallen leaves, old stems, or decaying flowers accumulate, as this can create a breeding ground for pathogens like Pythium and Phytophthora."
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+
+    </RelativeLayout>
+</ScrollView>

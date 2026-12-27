@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical">
+<RelativeLayout
+    android:id="@+id/main"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+tools:context=".fruitsmainpage"
+android:padding="15dp">
+
+    <RelativeLayout
+        android:id="@+id/head"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="72dp"
+            android:layout_centerHorizontal="true"
+            android:text="FRUITS"
+            android:textColor="@color/black"
+            android:textSize="30dp"
+            android:textStyle="bold"/>
+
+
+
+
+    </RelativeLayout>
+
+
+
+
+<ImageView
+    android:id="@+id/apple"
+    android:layout_width="161dp"
+    android:layout_height="151dp"
+    android:layout_below="@+id/head"
+    android:layout_marginTop="-7dp"
+    android:src="@drawable/fruit1" />
+
+<Button
+
+    android:id="@+id/but"
+    android:layout_width="116dp"
+    android:layout_height="wrap_content"
+    android:layout_below="@+id/apple"
+    android:layout_marginLeft="15dp"
+    android:layout_marginTop="18dp"
+    android:text="View"
+    android:textSize="18dp"
+    android:backgroundTint="@color/material_dynamic_primary20"/>
+
+<ImageView
+    android:id="@+id/orange"
+    android:layout_width="161dp"
+    android:layout_height="157dp"
+    android:layout_below="@+id/head"
+    android:layout_marginLeft="30dp"
+    android:layout_marginTop="-10dp"
+    android:layout_toRightOf="@+id/apple"
+    android:src="@drawable/fruit2" />
+
+<Button
+    android:id="@+id/bu1"
+    android:layout_width="116dp"
+    android:layout_height="wrap_content"
+    android:layout_below="@+id/orange"
+    android:layout_marginLeft="88dp"
+    android:layout_marginTop="18dp"
+    android:layout_toRightOf="@+id/but"
+    android:text="View"
+    android:textSize="18dp"
+    android:backgroundTint="@color/material_dynamic_primary20"/>
+
+<ImageView
+    android:id="@+id/strawberry"
+    android:layout_width="161dp"
+    android:layout_height="155dp"
+    android:layout_below="@+id/but"
+    android:layout_marginTop="25dp"
+    android:src="@drawable/fruit3" />
+
+<Button
+    android:id="@+id/bu2"
+    android:layout_width="116dp"
+    android:layout_height="wrap_content"
+    android:layout_below="@+id/bu1"
+    android:layout_marginLeft="20dp"
+    android:layout_marginTop="200dp"
+    android:text="View"
+    android:textSize="18dp"
+    android:backgroundTint="@color/material_dynamic_primary20"/>
+
+<ImageView
+    android:id="@+id/chikoo"
+    android:layout_width="177dp"
+    android:layout_height="153dp"
+    android:layout_below="@+id/bu1"
+    android:layout_marginLeft="33dp"
+    android:layout_marginTop="20dp"
+    android:layout_toRightOf="@+id/strawberry"
+    android:src="@drawable/fruit4" />
+
+    <Button
+        android:id="@+id/bu3"
+        android:layout_width="129dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/chikoo"
+        android:layout_marginLeft="82dp"
+        android:layout_marginTop="27dp"
+        android:layout_toRightOf="@id/bu2"
+        android:backgroundTint="@color/material_dynamic_primary20"
+        android:text="View"
+        android:textSize="18dp" />
+
+    <ImageView
+        android:id="@+id/watermelon"
+        android:layout_width="161dp"
+        android:layout_height="155dp"
+        android:layout_below="@+id/but"
+        android:layout_marginTop="273dp"
+        android:src="@drawable/watermelon" />
+
+    <Button
+        android:id="@+id/bu5"
+        android:layout_width="116dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/watermelon"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="25dp"
+        android:backgroundTint="@color/material_dynamic_primary20"
+        android:text="View"
+        android:textSize="18dp" />
+
+    <ImageView
+        android:id="@+id/grapes"
+        android:layout_width="177dp"
+        android:layout_height="153dp"
+        android:layout_below="@+id/bu1"
+        android:layout_marginLeft="34dp"
+        android:layout_marginTop="268dp"
+        android:layout_toRightOf="@+id/strawberry"
+        android:src="@drawable/grapes" />
+
+    <Button
+        android:id="@+id/bu6"
+        android:layout_width="129dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/chikoo"
+        android:layout_marginLeft="81dp"
+        android:layout_marginTop="273dp"
+        android:layout_toRightOf="@id/bu2"
+        android:backgroundTint="@color/material_dynamic_primary20"
+        android:text="View"
+        android:textSize="18dp" />
+
+    <ImageView
+        android:id="@+id/papaya"
+        android:layout_width="161dp"
+        android:layout_height="155dp"
+        android:layout_below="@+id/bu6"
+        android:layout_marginTop="22dp"
+        android:src="@drawable/papaya" />
+
+    <Button
+        android:id="@+id/bu7"
+        android:layout_width="116dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/papaya"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="25dp"
+        android:backgroundTint="@color/material_dynamic_primary20"
+        android:text="View"
+        android:textSize="18dp" />
+
+
+
+</RelativeLayout>
+</androidx.core.widget.NestedScrollView>
+

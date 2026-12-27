@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+
+        <TextView
+            android:id="@+id/txt1"
+            android:layout_width="376dp"
+            android:layout_height="37dp"
+            android:gravity="center"
+            android:text="PREVENTIONS "
+            android:textColor="@color/black"
+            android:textSize="18dp"
+            android:textStyle="bold" />
+
+        <com.denzcoskun.imageslider.ImageSlider
+            android:id="@+id/image_slider"
+            android:layout_width="wrap_content"
+            android:layout_height="187dp"
+            android:layout_below="@+id/txt1"
+            android:layout_marginTop="14dp"
+            app:iss_auto_cycle="true"
+            app:iss_delay="1000"
+            app:iss_period="1000"
+            app:iss_text_align="CENTER" />
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="362dp"
+            android:layout_height="25dp"
+            android:layout_below="@+id/image_slider"
+            android:text=" Preventions for Gray Mold disease "
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="wrap_content"
+            android:layout_height="458dp"
+            android:layout_below="@+id/txt2"
+            android:layout_marginTop="-17dp"
+            android:text="\n\n1]Cultural Practices:\n\n
+Space plants properly to improve airflow and reduce humidity.
+Water at the base of the plants (avoid overhead watering).
+Remove infected fruits, flowers, and leaves immediately.
+Use mulch (straw, dry leaves, or plastic mulch) to keep fruits off the soil.\n\n
+2] Chemical Control:\n\n
+Apply fungicides like captan, thiophanate-methyl, or fenhexamid at the first sign of infection.
+Use copper-based fungicides as a preventive measure before flowering.\n\n
+3]Organic Control:\n\n
+Spray a mixture of baking soda (1 tsp) + mild soap + water to prevent fungal spread.
+Apply neem oil (5ml per liter of water) or a garlic extract spray to suppress the fungus."
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="373dp"
+            android:layout_height="42dp"
+            android:layout_below="@+id/txt3"
+            android:layout_marginTop="4dp"
+            android:text=" Preventions for Powdery Mildew   disease "
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt5"
+            android:layout_width="388dp"
+            android:layout_height="411dp"
+            android:layout_below="@+id/txt4"
+            android:layout_marginTop="-41dp"
+            android:text="\n\n1]Cultural Practices:\n\n
+Plant resistant strawberry varieties when possible.
+Space plants properly and prune excess foliage to improve airflow.
+Avoid over-fertilizing with nitrogen, as it promotes soft, disease-prone growth.\n\n
+2]Chemical Control:\n\n
+Use sulfur-based fungicides or myclobutanil sprays to control severe infections.
+Apply potassium bicarbonate-based fungicides as a preventive measure."
+
+
+
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+
+    </RelativeLayout>
+</ScrollView>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical"
+    android:background="@drawable/prevention"
+    tools:context=".sunflower_prevention">
+
+
+
+    <RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+
+        <RelativeLayout
+            android:id="@+id/txt1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="72dp"
+                android:layout_centerHorizontal="true"
+                android:text="PREVENTION"
+                android:textColor="@color/black"
+                android:textSize="18dp"
+                android:textStyle="bold"/>
+
+
+
+
+        </RelativeLayout>
+
+
+
+
+
+
+
+        <com.denzcoskun.imageslider.ImageSlider
+        android:id="@+id/image_slider"
+        android:layout_below="@+id/txt1"
+        android:layout_width="414dp"
+        android:layout_height="201dp"
+        app:iss_auto_cycle="true"
+        app:iss_delay="1000"
+        app:iss_period="1000"
+        app:iss_text_align="CENTER" />
+
+
+        <TextView
+        android:id="@+id/txt2"
+        android:layout_width="362dp"
+        android:layout_height="25dp"
+        android:layout_below="@+id/image_slider"
+        android:text=" Preventions for rust  disease "
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="16dp" />
+
+
+        <TextView
+        android:id="@+id/txt3"
+        android:layout_width="393dp"
+        android:layout_height="436dp"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="-29dp"
+        android:text="\n\n1] Use Resistant Varieties:\n\n
+Plant rust-resistant sunflower varieties. These varieties are bred to resist infection and limit the spread of the disease. Some sunflower hybrids have been specifically developed for resistance to rust.\n\n
+2]Early Planting:\n\n
+Plant sunflowers early in the season to avoid the peak rust infection period, which usually occurs late in the growing season when the weather becomes more conducive to fungal growth.\n\n
+3]Proper Spacing:\n\n
+Maintain proper plant spacing to ensure good airflow between plants. This reduces humidity levels around the plants, which helps in preventing fungal growth.
+"
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+
+        <TextView
+        android:id="@+id/txt4"
+        android:layout_width="364dp"
+        android:layout_height="59dp"
+        android:layout_below="@+id/txt3"
+        android:textStyle="bold"
+        android:text=" Preventions for charcol rot disease "
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+
+        <TextView
+        android:id="@+id/txt5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt4"
+        android:layout_marginTop="-58dp"
+        android:text="\n\n1]Use Resistant Varieties:\n\n
+Select Resistant Varieties: Choose sunflower varieties with resistance or tolerance to charcoal rot, as this is one of the most effective ways to reduce disease impact. Although no varieties are completely immune, resistant ones show better resistance and are less affected.\n\n 2]Fungicide Application:\n\n
+Use Fungicides (if necessary): While not always highly effective for charcoal rot (since it’s soil-borne), some fungicides, such as those containing thiophanate-methyl or carbendazim, can help in reducing infection under high-risk conditions.\n\n3] Biological Control:\n\n
+Use Biological Agents: Some biological control agents, like Trichoderma spp. and Bacillus spp., have shown potential in suppressing the fungus in the soil. While not a primary treatment, they can be considered in integrated disease management approaches."
+        android:textColor="@color/black"
+        android:textSize="16dp" />
+
+
+
+    </RelativeLayout>
+</ScrollView>

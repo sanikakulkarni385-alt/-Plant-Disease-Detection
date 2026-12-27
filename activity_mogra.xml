@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+    android:background="@drawable/information"
+android:scrollbars="vertical">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="18dp">
+    <RelativeLayout
+        android:id="@+id/head"
+        android:layout_width="212dp"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_arrow_back_24" />
+
+        <TextView
+            android:id="@+id/txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="60dp"
+            android:paddingTop="11dp"
+            android:text="Mogra"
+            android:textColor="@color/black"
+            android:textSize="24dp"
+            android:textStyle="bold" />
+
+
+    </RelativeLayout>
+
+
+    <ImageView
+        android:id="@+id/vi"
+        android:layout_width="108dp"
+        android:layout_height="92dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="54dp"
+        android:src="@drawable/flower4" />
+
+    <TextView
+        android:id="@+id/txt1"
+        android:layout_width="366dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/vi"
+        android:paddingLeft="18dp"
+        android:text="Disease caused in marigold  plant :\n\n1] Rust Disease:\n"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="374dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt1"
+        android:layout_marginTop="-10dp"
+        android:padding="18dp"
+        android:text="Cause :\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="wrap_content"
+        android:layout_height="225dp"
+        android:layout_below="@+id/txt2"
+        android:layout_marginTop="-53dp"
+        android:padding="18dp"
+        android:text=" Rust disease in Mogra is caused by fungal pathogens, primarily Uromyces spp. The disease thrives in warm, humid conditions with poor air circulation. It spreads through windborne spores, water splashes, or contaminated tools. When the fungus infects the plant, it disrupts normal photosynthesis and weakens overall plant health. Poor garden hygiene, overcrowding, and excessive moisture further contribute to the development of rust disease"
+        android:textSize="17dp" />
+
+    <TextView
+        android:id="@+id/txt4"
+        android:layout_width="377dp"
+        android:layout_height="65dp"
+        android:layout_below="@+id/txt3"
+        android:layout_marginTop="-31dp"
+        android:padding="18dp"
+        android:text="Symptoms:\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt5"
+        android:layout_width="wrap_content"
+        android:layout_height="317dp"
+        android:layout_below="@+id/txt4"
+        android:layout_marginTop="-10dp"
+        android:padding="18dp"
+        android:text="1]Yellowing of Leaves (Chlorosis):\n
+
+The area around the rust spots turns yellow, leading to weakened leaves.\n2]Premature Leaf Drop:\n
+Infected leaves may dry out and fall off early, reducing the plant’s vigor.\n3]Reduced Flowering and Weak Growth:\n
+Severe infections weaken the plant, leading to poor flowering and stunted growth.\n4]Spore Spread in Humid Conditions:\n
+Rust spreads quickly in warm, humid weather, especially when moisture is present on leaves.\n"
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img"
+        android:layout_width="393dp"
+        android:layout_height="207dp"
+        android:layout_below="@+id/txt5"
+        android:src="@drawable/mograd1"
+        />
+
+    <TextView
+        android:id="@+id/txt6"
+        android:layout_width="360dp"
+        android:layout_height="66dp"
+        android:layout_below="@+id/img"
+        android:layout_marginTop="7dp"
+        android:padding="18dp"
+        android:text="2] Leaf spot \n"
+        android:textColor="@color/black"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt7"
+        android:layout_width="364dp"
+        android:layout_height="54dp"
+        android:layout_below="@+id/txt6"
+        android:layout_marginTop="-27dp"
+        android:padding="18dp"
+        android:text=" Cause : \n"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt7"
+        android:layout_marginTop="-25dp"
+        android:padding="18dp"
+        android:text="Sooty mold in jasmine plants is caused by the growth of black fungal species, such as Capnodium, Cladosporium, and Alternaria. These fungi do not directly infect the plant but grow on the sticky honeydew secreted by sap-sucking insects like aphids, whiteflies, mealybugs, and scale insects. The mold forms a black, powdery layer on leaves, stems, and buds, blocking sunlight and reducing photosynthesis. This leads to yellowing, stunted growth, and poor flowering. The primary way to manage sooty mold is to control the insect pests responsible for honeydew secretion using neem oil, insecticidal soap, or biological predators like ladybugs."
+        android:textColor="@color/black"
+        android:textSize="17dp" />
+
+    <TextView
+        android:id="@+id/txt9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt8"
+        android:layout_marginTop="-28dp"
+        android:padding="18dp"
+        android:text="Symptoms:\n"
+        android:textColor="@color/black"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt10"
+        android:layout_width="387dp"
+        android:layout_height="299dp"
+        android:layout_below="@+id/txt9"
+        android:layout_marginTop="-33dp"
+        android:text="1]Black, Sooty Coating on Leaves and Stems:\n
+A dark, black fungal layer appears on the upper surface of leaves, giving a dirty or dusty look.
+2]Sticky, Shiny Leaves (Honeydew Presence):\n
+Leaves may feel sticky due to honeydew secretions from pests.
+This sticky substance promotes mold growth.\n3]Reduced Photosynthesis and Yellowing Leaves:\n
+The black mold blocks sunlight, reducing photosynthesis.
+Leaves may turn yellow, wilt, or drop prematurely.\n"
+        android:textColor="@color/black"
+        android:textSize="17dp" />
+
+    <ImageView
+        android:id="@+id/img1"
+        android:layout_width="358dp"
+        android:layout_height="233dp"
+        android:layout_below="@+id/txt10"
+        android:layout_marginTop="-12dp"
+        android:src="@drawable/mograd2" />
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="356dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/img1"
+        android:layout_marginTop="10dp"
+        android:text="view preventions"
+        android:textSize="17dp" />
+
+
+</RelativeLayout>
+</ScrollView>

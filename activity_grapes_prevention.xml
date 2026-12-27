@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".Grapes_prevention"
+    android:background="@drawable/prevention">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+        <RelativeLayout
+            android:id="@+id/txt1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="72dp"
+                android:layout_centerHorizontal="true"
+                android:text="PREVENTION"
+                android:textColor="@color/black"
+                android:paddingTop="14dp"
+                android:textSize="20dp"
+                android:textStyle="bold"/>
+        </RelativeLayout>
+
+        <com.denzcoskun.imageslider.ImageSlider
+            android:id="@+id/image_slider"
+            android:layout_below="@+id/txt1"
+            android:layout_width="414dp"
+            android:layout_height="201dp"
+            app:iss_auto_cycle="true"
+            app:iss_delay="1000"
+            app:iss_period="1000"
+            app:iss_text_align="CENTER" />
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="362dp"
+            android:layout_height="25dp"
+            android:layout_below="@+id/image_slider"
+            android:text=" Preventions for  Powdery Mildew "
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="wrap_content"
+            android:layout_height="345dp"
+            android:layout_below="@+id/txt2"
+            android:layout_marginTop="-29dp"
+            android:text="\n\n1] Plant Disease-Resistant Varieties:\n\n
+
+Choose powdery mildew-resistant grape varieties like Concord, Chambourcin, or Norton.\n\n
+
+2]Proper Vineyard Management:\n\n
+
+Prune vines to improve air circulation and sunlight exposure.
+
+Train vines on trellises to keep leaves and fruits dry.\n\n
+
+3]Avoid Overcrowding and High Humidity:\n\n
+
+Maintain proper spacing between plants to reduce humidity.
+
+Avoid excessive use of nitrogen fertilizers, which promote soft, mildew-prone growth."
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="373dp"
+            android:layout_height="42dp"
+            android:layout_below="@+id/txt3"
+            android:layout_marginTop="4dp"
+            android:text=" Preventions for  Downy Mildew disease "
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt5"
+            android:layout_width="388dp"
+            android:layout_height="411dp"
+            android:layout_below="@+id/txt4"
+            android:layout_marginTop="-41dp"
+            android:text="\n\n1]Plant Resistant Varieties:\n\n
+
+Grow downy mildew-resistant grape varieties like Chambourcin, Vidal Blanc, and Norton.\n\n
+
+2]Improve Air Circulation and Reduce Humidity:\n\n
+
+Prune vines regularly to increase airflow and sunlight penetration.
+
+Space plants properly to prevent overcrowding and reduce moisture buildup.\n\n
+
+3]Avoid Overhead Irrigation:\n\n
+
+Use drip irrigation to keep leaves dry.
+
+Water early in the morning so plants dry quickly."
+
+
+            android:textColor="@color/black"
+            android:textSize="16dp" />
+
+
+    </RelativeLayout>
+</ScrollView>
